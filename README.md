@@ -101,11 +101,11 @@ Le même tour, vu derrière la voiture, dans un décor propre à chacun des 26 c
 
 ### Pensé aussi pour le téléphone
 
-Un graphique par écran, dans un seul sens de lecture.
+Une feuille par graphique, l'une après l'autre : un titre, une phrase, un dessin.
 
 | English | Español | Português |
 |:-:|:-:|:-:|
-| ![Les années sur téléphone, en anglais](docs/telephone-en-3.webp) | ![La course au total sur téléphone, en espagnol](docs/telephone-es-3.webp) | ![Les plus longues séries sur téléphone, en portugais](docs/telephone-pt-3.webp) |
+| ![Les années sur téléphone, en anglais](docs/telephone-en-4.webp) | ![La course au total sur téléphone, en espagnol](docs/telephone-es-4.webp) | ![Les plus longues séries sur téléphone, en portugais](docs/telephone-pt-4.webp) |
 
 ## La démarche
 
