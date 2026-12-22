@@ -13,7 +13,7 @@
 
 [English](https://jambar-f1.pages.dev/?lang=en), [العربية](https://jambar-f1.pages.dev/?lang=ar), [Español](https://jambar-f1.pages.dev/?lang=es), [Français](https://jambar-f1.pages.dev/?lang=fr), [Português](https://jambar-f1.pages.dev/?lang=pt)
 
-![Vue d'ensemble : un chiffre s'ouvre sur son graphique, et la sélection se répercute partout](docs/vue-ensemble-4.webp)
+![Vue d'ensemble : un chiffre s'ouvre sur son graphique, et la sélection se répercute partout](docs/vue-ensemble-5.webp)
 
 | 1 172 | 26 037 | 793 | 268 | 26 | 5 |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -39,7 +39,7 @@ Le copilote répond en langage courant, uniquement avec des chiffres calculés s
 
 Français, anglais, espagnol, portugais et arabe, où toute la page se lit de droite à gauche.
 
-![La course au total, en arabe, de droite à gauche](docs/arabe-2.webp)
+![La course au total, en arabe, de droite à gauche](docs/arabe-3.webp)
 
 | English | Español |
 |:-:|:-:|
@@ -49,9 +49,9 @@ Français, anglais, espagnol, portugais et arabe, où toute la page se lit de dr
 
 ### Des graphiques qui se répondent
 
-**Les années.** Plus un bloc est haut, plus il y a de victoires. Un ruban suit un pilote d'une année à la suivante, de 1950 à aujourd'hui.
+**Les années.** Plus un bloc est haut, plus il y a de victoires. Un ruban suit un pilote d'une année à la suivante, de 1950 à aujourd'hui, et une coupe désigne le champion du monde.
 
-![Les cinq premiers de chaque année, reliés par des rubans](docs/annees.webp)
+![Les cinq premiers de chaque année, reliés par des rubans](docs/annees-2.webp)
 
 **Les saisons.** Une case par Grand Prix, à la couleur de l'écurie qui l'a gagné.
 
@@ -64,6 +64,14 @@ Français, anglais, espagnol, portugais et arabe, où toute la page se lit de dr
 **Les carrières.** Saison par saison, avec les titres et la part des départs gagnés.
 
 ![Les carrières des six pilotes les plus victorieux](docs/carrieres.webp)
+
+**La course au total.** Une tour par pilote, un bloc par saison, à la couleur de l'écurie de l'année.
+
+![Les victoires des huit pilotes les plus victorieux, saison par saison](docs/course-au-total.webp)
+
+**Les séries.** Les plus longues suites de victoires, circuit après circuit.
+
+![Les plus longues séries de victoires, avec le drapeau, le nom et le dessin de chaque circuit](docs/series.webp)
 
 **Les départs.** D'où partent les victoires, et à quelles écuries elles profitent.
 
@@ -93,9 +101,11 @@ Le même tour, vu derrière la voiture, dans un décor propre à chacun des 26 c
 
 ### Pensé aussi pour le téléphone
 
+Un graphique par écran, dans un seul sens de lecture.
+
 | English | Español | Português |
 |:-:|:-:|:-:|
-| ![Les années sur téléphone, en anglais](docs/telephone-en-2.webp) | ![Le classement sur téléphone, en espagnol](docs/telephone-es-2.webp) | ![Les saisons sur téléphone, en portugais](docs/telephone-pt-2.webp) |
+| ![Les années sur téléphone, en anglais](docs/telephone-en-3.webp) | ![La course au total sur téléphone, en espagnol](docs/telephone-es-3.webp) | ![Les plus longues séries sur téléphone, en portugais](docs/telephone-pt-3.webp) |
 
 ## La démarche
 
