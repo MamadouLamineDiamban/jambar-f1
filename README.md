@@ -13,7 +13,7 @@
 
 [English](https://jambar-f1.pages.dev/?lang=en), [العربية](https://jambar-f1.pages.dev/?lang=ar), [Español](https://jambar-f1.pages.dev/?lang=es), [Français](https://jambar-f1.pages.dev/?lang=fr), [Português](https://jambar-f1.pages.dev/?lang=pt)
 
-![Vue d'ensemble : un chiffre s'ouvre sur son graphique, et la sélection se répercute partout](docs/vue-ensemble-3.webp)
+![Vue d'ensemble : un chiffre s'ouvre sur son graphique, et la sélection se répercute partout](docs/vue-ensemble-4.webp)
 
 | 1 172 | 26 037 | 793 | 268 | 26 | 5 |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -39,7 +39,7 @@ Le copilote répond en langage courant, uniquement avec des chiffres calculés s
 
 Français, anglais, espagnol, portugais et arabe, où toute la page se lit de droite à gauche.
 
-![Vue d'ensemble en arabe, de droite à gauche](docs/arabe.webp)
+![La course au total, en arabe, de droite à gauche](docs/arabe-2.webp)
 
 | English | Español |
 |:-:|:-:|
@@ -49,13 +49,25 @@ Français, anglais, espagnol, portugais et arabe, où toute la page se lit de dr
 
 ### Des graphiques qui se répondent
 
-**Les décennies.** Plus un bloc est haut, plus il y a de victoires. Un ruban suit un pilote d'une décennie à l'autre.
+**Les années.** Plus un bloc est haut, plus il y a de victoires. Un ruban suit un pilote d'une année à la suivante, de 1950 à aujourd'hui.
 
-![Les cinq premiers de chaque décennie, reliés par des rubans](docs/decennies.webp)
+![Les cinq premiers de chaque année, reliés par des rubans](docs/annees.webp)
 
-**Les saisons.** En couleur, la part du meilleur pilote dans les victoires de l'année.
+**Les saisons.** Une case par Grand Prix, à la couleur de l'écurie qui l'a gagné.
 
-![Chaque saison depuis 1950 et son meilleur pilote](docs/saisons.webp)
+![Chaque Grand Prix depuis 1950, rangé par saison et par vainqueur](docs/saisons-2.webp)
+
+**La sélection.** Un pilote et une décennie choisis, tous les graphiques se recalculent : ici, les 73 victoires de Lewis Hamilton dans les années 2010, course par course.
+
+![Les victoires de Lewis Hamilton de 2010 à 2019, avec la ville de chaque course](docs/saisons-hamilton.webp)
+
+**Les carrières.** Saison par saison, avec les titres et la part des départs gagnés.
+
+![Les carrières des six pilotes les plus victorieux](docs/carrieres.webp)
+
+**Les départs.** D'où partent les victoires, et à quelles écuries elles profitent.
+
+![Des places de départ aux écuries victorieuses](docs/departs.webp)
 
 **Le globe.** 78 circuits, du monde entier jusqu'au tracé.
 
@@ -67,7 +79,9 @@ Un tour réel, mesuré sur la voiture : vitesse, freinages, rapports et relief.
 
 ![Spa-Francorchamps en 3D, coloré selon la vitesse](docs/circuit-spa.webp)
 
-![Le même tour, vu derrière la voiture](docs/tour-spa.webp)
+Le même tour, vu derrière la voiture, dans un décor propre à chacun des 26 circuits.
+
+![Le premier virage de Spa-Francorchamps, vu derrière la voiture](docs/tour-spa-2.webp)
 
 ### Les pilotes, un par un ou face à face
 
@@ -81,7 +95,7 @@ Un tour réel, mesuré sur la voiture : vitesse, freinages, rapports et relief.
 
 | English | Español | Português |
 |:-:|:-:|:-:|
-| ![Les décennies sur téléphone, en anglais](docs/telephone-en.webp) | ![Le classement sur téléphone, en espagnol](docs/telephone-es.webp) | ![Les saisons sur téléphone, en portugais](docs/telephone-pt.webp) |
+| ![Les années sur téléphone, en anglais](docs/telephone-en-2.webp) | ![Le classement sur téléphone, en espagnol](docs/telephone-es-2.webp) | ![Les saisons sur téléphone, en portugais](docs/telephone-pt-2.webp) |
 
 ## La démarche
 
