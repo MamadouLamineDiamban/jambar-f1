@@ -95,7 +95,7 @@ Un tour réel, mesuré sur la voiture : vitesse, freinages, rapports et relief.
 
 Le même tour, vu derrière la voiture, dans un décor propre à chacun des 26 circuits.
 
-![La voiture suivie à Monza, Monaco, Spielberg et Spa-Francorchamps](docs/suivi-voiture-2.webp)
+![La voiture suivie à Monza, Suzuka, Spa-Francorchamps et Spielberg](docs/suivi-voiture-3.webp)
 
 ### Les pilotes, un par un ou face à face
 
