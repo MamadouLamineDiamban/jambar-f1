@@ -7,19 +7,37 @@
 ![Python](https://img.shields.io/badge/Python-3776AB)
 ![pandas](https://img.shields.io/badge/pandas-150458)
 ![JavaScript](https://img.shields.io/badge/JavaScript-444444)
-![Intégration continue](https://img.shields.io/badge/int%C3%A9gration%20continue-2EA44F)
+[![CI](https://github.com/MamadouLamineDiamban/jambar-f1/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/MamadouLamineDiamban/jambar-f1/actions/workflows/ci.yml)
 
 ### [Ouvrir le site : jambar-f1.pages.dev](https://jambar-f1.pages.dev/)
 
 [English](https://jambar-f1.pages.dev/?lang=en), [العربية](https://jambar-f1.pages.dev/?lang=ar), [Español](https://jambar-f1.pages.dev/?lang=es), [Français](https://jambar-f1.pages.dev/?lang=fr), [Português](https://jambar-f1.pages.dev/?lang=pt)
 
-![JAMBAR F1 : globe des circuits, vue d'ensemble, tableau de bord, fiches, circuit en 3D, records, duel](docs/jambar_f1.gif)
+![Vue d'ensemble : un chiffre s'ouvre sur son graphique, et la sélection se répercute partout](docs/vue-ensemble.webp)
 
 | 1 172 | 26 037 | 793 | 268 | 26 | 5 |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | Grands Prix | résultats | pilotes | contrôles officiels | circuits en 3D | langues |
 
 </div>
+
+## Le site en images
+
+**Le globe.** 78 circuits, du monde entier jusqu'au tracé.
+
+![Globe des circuits, du monde à l'Europe puis à un circuit](docs/globe.webp)
+
+**Les circuits en 3D.** Un tour réel, mesuré sur la voiture : vitesse, freinages, rapports et relief.
+
+![Spa-Francorchamps en 3D, coloré selon la vitesse](docs/circuit-3d.webp)
+
+![Le même tour, vu derrière la voiture](docs/tour-embarque.webp)
+
+**Les fiches.** Pilotes, écuries, circuits et saisons, chacun avec ses repères et son rang dans l'histoire.
+
+![Fiche d'Ayrton Senna](docs/fiche-pilote.webp)
+
+<sub>Photo : [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Senna_1992_Monaco_cropped_2.jpg), auteur et licence sur la page du fichier.</sub>
 
 ## La démarche
 
@@ -38,9 +56,23 @@
 - **La pole compte de plus en plus.** 38 % des victoires partaient de la pole entre 1950 et 1979, 53 % depuis 2010.
 - **À barème égal, Fangio reste au sommet.** Meilleur pic sur trois saisons : Fangio 1954-1956 (20,7 points par course), devant Verstappen 2021-2023 (20,4) et Hamilton 2018-2020 (19,9).
 
-## Code source
+## Le code
 
-Le code de la collecte, des calculs et du site est conservé dans un dépôt privé. Je le présente volontiers lors d'un échange.
+Ce dépôt contient la partie qui garantit la qualité des données. Les statistiques, les modèles, la 3D, le copilote et le site sont dans un dépôt privé, que je présente volontiers lors d'un échange.
+
+| Fichier | Rôle |
+|---|---|
+| [`get_historical_data.py`](src/data/get_historical_data.py) | Collecte par pages, avec reprise. Le nombre de lignes reçues est comparé au total annoncé ; une saison est écrite en entier ou pas du tout. |
+| [`process_f1_data.py`](src/data/process_f1_data.py) | Passage du JSON brut à 8 tables Parquet typées. |
+| [`schemas.py`](src/data/schemas.py) | Règles de validation, cas historiques compris : dans les années 1950, deux pilotes pouvaient partager une voiture, donc une même place. |
+| [`tests/`](tests) | Coupures, réponses incomplètes, doublons et valeurs hors bornes, testés sans réseau à chaque modification. |
+
+```bash
+pip install -r requirements-dev.txt
+python -m pytest                        # tests, sans réseau
+python -m src.data.get_historical_data  # collecte complète, depuis 1950
+python -m src.data.process_f1_data      # tables Parquet validées
+```
 
 ## Sources
 

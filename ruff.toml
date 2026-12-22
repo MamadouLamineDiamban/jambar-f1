@@ -1,0 +1,7 @@
+# Configuration du lint (ruff). Lancé en CI par `make lint`.
+target-version = "py312"
+line-length = 120
+
+[lint]
+# E/W : pycodestyle, F : pyflakes (imports inutiles, noms indéfinis), I : tri des imports
+select = ["E", "W", "F", "I"]
