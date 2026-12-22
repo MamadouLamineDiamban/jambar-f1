@@ -13,7 +13,7 @@
 
 [English](https://jambar-f1.pages.dev/?lang=en), [العربية](https://jambar-f1.pages.dev/?lang=ar), [Español](https://jambar-f1.pages.dev/?lang=es), [Français](https://jambar-f1.pages.dev/?lang=fr), [Português](https://jambar-f1.pages.dev/?lang=pt)
 
-![Vue d'ensemble : un chiffre s'ouvre sur son graphique, et la sélection se répercute partout](docs/vue-ensemble.webp)
+![Vue d'ensemble : un chiffre s'ouvre sur son graphique, et la sélection se répercute partout](docs/vue-ensemble-2.webp)
 
 | 1 172 | 26 037 | 793 | 268 | 26 | 5 |
 |:-:|:-:|:-:|:-:|:-:|:-:|
