@@ -13,7 +13,7 @@
 
 [English](https://jambar-f1.pages.dev/?lang=en), [العربية](https://jambar-f1.pages.dev/?lang=ar), [Español](https://jambar-f1.pages.dev/?lang=es), [Français](https://jambar-f1.pages.dev/?lang=fr), [Português](https://jambar-f1.pages.dev/?lang=pt)
 
-![Vue d'ensemble : un chiffre s'ouvre sur son graphique, et la sélection se répercute partout](docs/vue-ensemble-2.webp)
+![Vue d'ensemble : un chiffre s'ouvre sur son graphique, et la sélection se répercute partout](docs/vue-ensemble-3.webp)
 
 | 1 172 | 26 037 | 793 | 268 | 26 | 5 |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -23,21 +23,65 @@
 
 ## Le site en images
 
+### Une question, un chiffre, une preuve
+
+Le copilote répond en langage courant, uniquement avec des chiffres calculés sur les données du site. Il connaît aussi le règlement et les raisons de ses changements.
+
+| Un classement | Une comparaison |
+|:-:|:-:|
+| ![Copilote : qui a gagné le plus de courses à Monaco ?](docs/copilote-monaco.webp) | ![Copilote : compare Senna et Prost](docs/copilote-duel.webp) |
+
+| Une règle | Un terme technique |
+|:-:|:-:|
+| ![Copilote : pourquoi les ravitaillements ont été interdits ?](docs/copilote-ravitaillement.webp) | ![Copilote : c'est quoi le DRS ?](docs/copilote-drs.webp) |
+
+### Cinq langues, copilote compris
+
+Français, anglais, espagnol, portugais et arabe, où toute la page se lit de droite à gauche.
+
+![Vue d'ensemble en arabe, de droite à gauche](docs/arabe.webp)
+
+| English | Español |
+|:-:|:-:|
+| ![Copilote en anglais](docs/copilote-en.webp) | ![Copilote en espagnol](docs/copilote-es.webp) |
+| **Português** | **العربية** |
+| ![Copilote en portugais](docs/copilote-pt.webp) | ![Copilote en arabe](docs/copilote-ar.webp) |
+
+### Des graphiques qui se répondent
+
+**Les décennies.** Plus un bloc est haut, plus il y a de victoires. Un ruban suit un pilote d'une décennie à l'autre.
+
+![Les cinq premiers de chaque décennie, reliés par des rubans](docs/decennies.webp)
+
+**Les saisons.** En couleur, la part du meilleur pilote dans les victoires de l'année.
+
+![Chaque saison depuis 1950 et son meilleur pilote](docs/saisons.webp)
+
 **Le globe.** 78 circuits, du monde entier jusqu'au tracé.
 
-![Globe des circuits, du monde à l'Europe puis à un circuit](docs/globe.webp)
+![Globe des circuits, du monde à l'Europe puis à un circuit](docs/globe-2.webp)
 
-**Les circuits en 3D.** Un tour réel, mesuré sur la voiture : vitesse, freinages, rapports et relief.
+### Un tour de circuit en 3D
 
-![Spa-Francorchamps en 3D, coloré selon la vitesse](docs/circuit-3d.webp)
+Un tour réel, mesuré sur la voiture : vitesse, freinages, rapports et relief.
 
-![Le même tour, vu derrière la voiture](docs/tour-embarque.webp)
+![Spa-Francorchamps en 3D, coloré selon la vitesse](docs/circuit-spa.webp)
 
-**Les fiches.** Pilotes, écuries, circuits et saisons, chacun avec ses repères et son rang dans l'histoire.
+![Le même tour, vu derrière la voiture](docs/tour-spa.webp)
 
-![Fiche d'Ayrton Senna](docs/fiche-pilote.webp)
+### Les pilotes, un par un ou face à face
+
+![Fiche d'Ayrton Senna](docs/fiche-senna.webp)
+
+![Duel entre Senna et Prost](docs/duel.webp)
 
 <sub>Photo : [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Senna_1992_Monaco_cropped_2.jpg), auteur et licence sur la page du fichier.</sub>
+
+### Pensé aussi pour le téléphone
+
+| English | Español | Português |
+|:-:|:-:|:-:|
+| ![Les décennies sur téléphone, en anglais](docs/telephone-en.webp) | ![Le classement sur téléphone, en espagnol](docs/telephone-es.webp) | ![Les saisons sur téléphone, en portugais](docs/telephone-pt.webp) |
 
 ## La démarche
 
