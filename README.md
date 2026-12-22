@@ -101,11 +101,13 @@ Le même tour, vu derrière la voiture, dans un décor propre à chacun des 26 c
 
 ### Pensé aussi pour le téléphone
 
-Une feuille par graphique, l'une après l'autre : un titre, une phrase, un dessin.
+Une carte par graphique, à la couleur du meneur : un grand chiffre, une phrase, un dessin.
 
 | English | Español | Português |
 |:-:|:-:|:-:|
-| ![Les années sur téléphone, en anglais](docs/telephone-en-4.webp) | ![La course au total sur téléphone, en espagnol](docs/telephone-es-4.webp) | ![Les plus longues séries sur téléphone, en portugais](docs/telephone-pt-4.webp) |
+| ![Les années sur téléphone, en anglais](docs/telephone-en-5.webp) | ![La course au total sur téléphone, en espagnol](docs/telephone-es-5.webp) | ![Les plus longues séries sur téléphone, en portugais](docs/telephone-pt-5.webp) |
+
+<sub>Photos : [Max Verstappen](https://commons.wikimedia.org/wiki/File:Max_Verstappen_2017_Malaysia_3_%28cropped%29.jpg) et [Lewis Hamilton](https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852498120773%29_%28cropped%29.jpg), Wikimedia Commons, auteur et licence sur la page de chaque fichier.</sub>
 
 ## La démarche
 
