@@ -55,7 +55,7 @@ Français, anglais, espagnol, portugais et arabe, où toute la page se lit de dr
 
 **Le détail.** Un clic sur un bloc ouvre l'année du pilote, course par course : ici, les 19 victoires de Max Verstappen en 2023. Tous les autres graphiques se recalculent sur cette sélection.
 
-![L'année 2023 de Max Verstappen, course par course, ouverte sur le graphique](docs/detail.webp)
+![L'année 2023 de Max Verstappen, course par course, ouverte sur le graphique](docs/detail-2.webp)
 
 **Les pilotes.** Leur carrière saison par saison, avec les titres et la part des départs gagnés. Les 793 pilotes sont accessibles, en faisant défiler ou en cherchant un nom.
 
@@ -67,9 +67,9 @@ Français, anglais, espagnol, portugais et arabe, où toute la page se lit de dr
 
 **Les séries.** Les plus longues suites de victoires, circuit après circuit, et la course qui les a arrêtées.
 
-![Les plus longues séries de victoires, avec le drapeau, le nom et le dessin de chaque circuit](docs/series-2.webp)
+![Les plus longues séries de victoires, avec le drapeau, le nom et le dessin de chaque circuit](docs/series-3.webp)
 
-<sub>Photos : [Max Verstappen](https://commons.wikimedia.org/wiki/File:Max_Verstappen_2017_Malaysia_3_%28cropped%29.jpg), [Alberto Ascari](https://commons.wikimedia.org/wiki/File:1953-06-29_Monza_Alberto_Ascari_%28cropped%29.png), [Sebastian Vettel](https://commons.wikimedia.org/wiki/File:Sebastian_Vettel_2010_Japan.jpg) et [Michael Schumacher](https://commons.wikimedia.org/wiki/File:Michael_Schumacher-I%27m_the_man_%28cropped%29.jpg), Wikimedia Commons, auteur et licence sur la page de chaque fichier.</sub>
+<sub>Photos : [Max Verstappen](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg), [Alberto Ascari](https://commons.wikimedia.org/wiki/File:Grote_Prijs_Nederlandse_autoraces_Zandvoort._Winnaar_Askari_en_Z._K._M._de_Prins,_Bestanddeelnr_905-2688_%28cropped%29.jpg), [Sebastian Vettel](https://commons.wikimedia.org/wiki/File:Sebastian_Vettel_2015_Malaysia_podium_1.jpg) et [Michael Schumacher](https://commons.wikimedia.org/wiki/File:GP_Imola2005_Podium_%28Michael_Schumacher%29.jpg), Wikimedia Commons, auteur et licence sur la page de chaque fichier.</sub>
 
 **Les champions.** Les 77 titres mondiaux, à la couleur de l'écurie de l'année.
 
@@ -97,13 +97,23 @@ Le même tour, vu derrière la voiture, dans un décor propre à chacun des 26 c
 
 ![La voiture suivie à Monza, Suzuka, Spa-Francorchamps et Spielberg](docs/suivi-voiture-3.webp)
 
-### Les pilotes, un par un ou face à face
+### Les fiches : pilotes, écuries, circuits, saisons et duels
 
-![Fiche d'Ayrton Senna](docs/fiche-senna.webp)
+Au centre, une monoplace en 3D entourée des 77 saisons : chaque bloc prend la couleur de l'écurie du champion, et sa hauteur dit la part des courses qu'il a gagnées. La voiture change de livrée selon le pilote ou l'écurie que l'on regarde.
 
-![Duel entre Senna et Prost](docs/duel.webp)
+![Les fiches : une monoplace en 3D au centre des 77 saisons, et cinq familles autour](docs/fiches-1.webp)
 
-<sub>Photo : [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Senna_1992_Monaco_cropped_2.jpg), auteur et licence sur la page du fichier.</sub>
+Dans la famille des circuits, elle parcourt le tracé choisi.
+
+![Les circuits : la monoplace sur le tracé d'Abu Dhabi, au milieu des saisons](docs/fiches-circuits-1.webp)
+
+Chaque fiche détaille ensuite une carrière, et le duel met deux pilotes face à face.
+
+![Fiche d'Ayrton Senna](docs/fiche-senna-2.webp)
+
+![Duel entre Senna et Prost](docs/duel-2.webp)
+
+<sub>Photos : [Andrea Kimi Antonelli](https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010_%28cropped2%29.jpg), [Max Verstappen](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg), [George Russell](https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3019_%28cropped%29.jpg), [Lando Norris](https://commons.wikimedia.org/wiki/File:2026-08-22_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2551_%28cropped%29.jpg), [Ayrton Senna](https://commons.wikimedia.org/wiki/File:Senna_1992_Monaco_cropped_2.jpg), [Alain Prost](https://commons.wikimedia.org/wiki/File:Alain_Prost_in_1985_%28cropped%29.jpg), [Lewis Hamilton](https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852498120773%29_%28cropped%29.jpg), [Nico Rosberg](https://commons.wikimedia.org/wiki/File:Nico_Rosberg_2016_Malaysia_1.jpg), [Sebastian Vettel](https://commons.wikimedia.org/wiki/File:Sebastian_Vettel_2015_Malaysia_podium_1.jpg) et [Fernando Alonso](https://commons.wikimedia.org/wiki/File:Alonso,_2005_San_Marino_Grand_Prix_Podium.JPG), Wikimedia Commons, auteur et licence sur la page de chaque fichier.</sub>
 
 ### Pensé aussi pour le téléphone
 
@@ -111,9 +121,9 @@ Une carte par graphique, à la couleur du meneur : un grand chiffre, une phrase,
 
 | English | Español | Português |
 |:-:|:-:|:-:|
-| ![Les années sur téléphone, en anglais](docs/telephone-en-6.webp) | ![Les pilotes sur téléphone, en espagnol](docs/telephone-es-6.webp) | ![Les plus longues séries sur téléphone, en portugais](docs/telephone-pt-6.webp) |
+| ![Les années sur téléphone, en anglais](docs/telephone-en-7.webp) | ![Les pilotes sur téléphone, en espagnol](docs/telephone-es-6.webp) | ![Les plus longues séries sur téléphone, en portugais](docs/telephone-pt-7.webp) |
 
-<sub>Photos : [Max Verstappen](https://commons.wikimedia.org/wiki/File:Max_Verstappen_2017_Malaysia_3_%28cropped%29.jpg) et [Lewis Hamilton](https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852498120773%29_%28cropped%29.jpg), Wikimedia Commons, auteur et licence sur la page de chaque fichier.</sub>
+<sub>Photos : [Max Verstappen](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg) et [Lewis Hamilton](https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852498120773%29_%28cropped%29.jpg), Wikimedia Commons, auteur et licence sur la page de chaque fichier.</sub>
 
 ## La démarche
 
