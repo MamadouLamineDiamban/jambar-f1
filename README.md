@@ -13,7 +13,7 @@
 
 [English](https://jambar-f1.pages.dev/?lang=en), [العربية](https://jambar-f1.pages.dev/?lang=ar), [Español](https://jambar-f1.pages.dev/?lang=es), [Français](https://jambar-f1.pages.dev/?lang=fr), [Português](https://jambar-f1.pages.dev/?lang=pt)
 
-![Vue d'ensemble : six graphiques autour du globe, chacun s'ouvre en grand, et la sélection se répercute partout](docs/vue-ensemble-9.webp)
+![Vue d'ensemble : six graphiques autour du globe, chacun s'ouvre en grand, et la sélection se répercute partout](docs/vue-ensemble-10.webp)
 
 | 1 172 | 25 993 | 791 | 272 | 26 | 5 |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -39,7 +39,7 @@ Le copilote comprend les mots de tous les jours et répond uniquement avec des c
 
 Français, anglais, espagnol, portugais et arabe, où toute la page se lit de droite à gauche.
 
-![Les victoires par année en arabe, de droite à gauche](docs/arabe-6.webp)
+![Les victoires par année en arabe, de droite à gauche](docs/arabe-7.webp)
 
 | English | Español |
 |:-:|:-:|
@@ -51,51 +51,51 @@ Français, anglais, espagnol, portugais et arabe, où toute la page se lit de dr
 
 **Les années.** Plus un bloc est haut, plus il y a de victoires. Un ruban suit un pilote d'une année à la suivante, de 1950 à aujourd'hui, et une coupe désigne le champion du monde.
 
-![Les cinq premiers de chaque année, reliés par des rubans](docs/annees-5.webp)
+![Les cinq premiers de chaque année, reliés par des rubans](docs/annees-6.webp)
 
 **Le détail.** Un clic sur un bloc ouvre l'année du pilote, course par course : ici, les 19 victoires de Max Verstappen en 2023. Tous les autres graphiques se recalculent sur cette sélection.
 
-![L'année 2023 de Max Verstappen, course par course, ouverte sur le graphique](docs/detail-4.webp)
+![L'année 2023 de Max Verstappen, course par course, ouverte sur le graphique](docs/detail-5.webp)
 
 **Les pilotes.** Leur carrière saison par saison, avec les titres et la part des départs gagnés. Les 791 pilotes sont accessibles, en faisant défiler ou en cherchant un nom.
 
-![Les carrières des cinq pilotes les plus victorieux](docs/carrieres-4.webp)
+![Les carrières des cinq pilotes les plus victorieux](docs/carrieres-5.webp)
 
 **Côte à côte.** Sept mesures en face l'une de l'autre, et un ruban qui suit le même pilote de l'une à l'autre.
 
-![Les meilleurs pilotes comparés sur sept mesures, reliés par des rubans](docs/cote-a-cote-3.webp)
+![Les meilleurs pilotes comparés sur sept mesures, reliés par des rubans](docs/cote-a-cote-4.webp)
 
 **Les séries.** Les plus longues suites de victoires, circuit après circuit, et la course qui les a arrêtées.
 
-![Les plus longues séries de victoires, avec le drapeau, le nom et le dessin de chaque circuit](docs/series-5.webp)
+![Les plus longues séries de victoires, avec le drapeau, le nom et le dessin de chaque circuit](docs/series-6.webp)
 
 <sub>Photos : [Max Verstappen](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg), [Alberto Ascari](https://commons.wikimedia.org/wiki/File:Grote_Prijs_Nederlandse_autoraces_Zandvoort._Winnaar_Askari_en_Z._K._M._de_Prins,_Bestanddeelnr_905-2688_%28cropped%29.jpg), [Sebastian Vettel](https://commons.wikimedia.org/wiki/File:Sebastian_Vettel_2015_Malaysia_podium_1.jpg) et [Michael Schumacher](https://commons.wikimedia.org/wiki/File:GP_Imola2005_Podium_%28Michael_Schumacher%29.jpg), Wikimedia Commons, auteur et licence sur la page de chaque fichier.</sub>
 
 **Les champions.** Les 77 titres mondiaux, à la couleur de l'écurie de l'année.
 
-![Tous les champions du monde depuis 1950 et leurs années de titre](docs/champions-3.webp)
+![Tous les champions du monde depuis 1950 et leurs années de titre](docs/champions-4.webp)
 
 **Les départs.** D'où partent les victoires, et à quelles écuries elles profitent.
 
-![Des places de départ aux écuries victorieuses](docs/departs-4.webp)
+![Des places de départ aux écuries victorieuses](docs/departs-5.webp)
 
 **Tous les chiffres.** Le recordman de chaque mesure.
 
-![Le détenteur du record pour chaque mesure](docs/chiffres-3.webp)
+![Le détenteur du record pour chaque mesure](docs/chiffres-4.webp)
 
 **Le globe.** 78 circuits, du monde entier jusqu'au tracé.
 
-![Globe des circuits : Monza en tête, avec 76 victoires](docs/globe-3.webp)
+![Globe des circuits : Monza en tête, avec 76 victoires](docs/globe-4.webp)
 
 ### Un tour de circuit en 3D
 
 Un tour réel, mesuré sur la voiture : vitesse, freinages, rapports et relief.
 
-![Spa-Francorchamps en relief, coloré selon la vitesse, avec le nom des virages](docs/circuit-spa-3.webp)
+![Spa-Francorchamps en relief, coloré selon la vitesse, avec le nom des virages](docs/circuit-spa-4.webp)
 
 Le même tour, vu derrière la voiture : virage à venir, vitesse, rapport, frein et DRS.
 
-![Le Raidillon de l'Eau Rouge vu derrière la voiture, avec le relevé du tour](docs/suivi-voiture-6.webp)
+![Le Raidillon de l'Eau Rouge vu derrière la voiture, avec le relevé du tour](docs/suivi-voiture-7.webp)
 
 Un décor propre à chacun des 26 circuits.
 
@@ -105,31 +105,29 @@ Un décor propre à chacun des 26 circuits.
 
 Au centre, une monoplace dessinée en points. Autour, six familles : pilotes, écuries, duel, circuits, saisons et Grands Prix, chacune avec sa liste complète et sa recherche.
 
-![Les fiches : une monoplace dessinée en points au centre, pilotes, écuries, duel, circuits, saisons et Grands Prix autour](docs/fiches-4.webp)
+![Les fiches : une monoplace dessinée en points au centre, pilotes, écuries, duel, circuits, saisons et Grands Prix autour](docs/fiches-5.webp)
 
 Chaque fiche suit le même plan. Le portrait du pilote apparaît derrière la voiture, à la couleur de son écurie, et six blocs s'ouvrent sur place. Chacun a son dessin : un pneu par victoire, un ruban pour le rang au championnat, les monoplaces de l'époque pour les écuries, un point par course face aux coéquipiers.
 
-![Fiche d'Ayrton Senna : portrait derrière la monoplace, et six blocs autour](docs/fiche-senna-6.webp)
+![Fiche d'Ayrton Senna : portrait derrière la monoplace, et six blocs autour](docs/fiche-senna-7.webp)
 
 Le duel met deux pilotes face à face, sur toute leur carrière puis sur leurs seules courses communes.
 
-![Duel entre Senna et Prost](docs/duel-6.webp)
+![Duel entre Senna et Prost](docs/duel-7.webp)
 
 Un circuit remplace la voiture par son tracé, en relief quand les altitudes sont mesurées. Un bouton mène au tour complet. Ses vainqueurs forment un drapeau, une case par édition, et la grille de départ montre d'où l'on gagne.
 
-![Fiche de Spa-Francorchamps : tracé en relief, vainqueurs, écuries, vitesse sur le tour](docs/fiche-spa-5.webp)
+![Fiche de Spa-Francorchamps : tracé en relief, vainqueurs, écuries, vitesse sur le tour](docs/fiche-spa-6.webp)
 
-![La liste des circuits, avec le tracé choisi à côté](docs/fiches-circuits-4.webp)
+![La liste des circuits, avec le tracé choisi à côté](docs/fiches-circuits-5.webp)
 
 <sub>Photos : [Andrea Kimi Antonelli](https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010_%28cropped2%29.jpg), [Max Verstappen](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg), [George Russell](https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3019_%28cropped%29.jpg), [Lando Norris](https://commons.wikimedia.org/wiki/File:2026-08-22_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2551_%28cropped%29.jpg), [Ayrton Senna](https://commons.wikimedia.org/wiki/File:Senna_1992_Monaco_cropped_2.jpg), [Alain Prost](https://commons.wikimedia.org/wiki/File:Alain_Prost_in_1985_%28cropped%29.jpg), [Michael Schumacher](https://commons.wikimedia.org/wiki/File:GP_Imola2005_Podium_%28Michael_Schumacher%29.jpg) et [Lewis Hamilton](https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852498120773%29_%28cropped%29.jpg), Wikimedia Commons, auteur et licence sur la page de chaque fichier.</sub>
 
 ### Les records
 
-83 classements rangés en six familles : carrière, séries, âges, saison, malchance, équipes. Chaque record prend la forme qui lui va : des marches, des chaînes, une échelle des âges, une grille de départ. Des flèches passent de l'un à l'autre.
+83 classements rangés en six familles : carrière, séries, âges, saison, malchance, équipes. Chaque record prend la forme qui lui va : une course de monoplaces, des chaînes, une échelle des âges, des anneaux. Des flèches passent de l'un à l'autre.
 
-![Les records : Lewis Hamilton au centre avec ses 14 records, et six familles autour, carrière, séries, âges, saison, malchance et équipes](docs/records-2.webp)
-
-<sub>Photo : [Lewis Hamilton](https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852498120773%29_%28cropped%29.jpg), Wikimedia Commons, auteur et licence sur la page du fichier.</sub>
+![Les records : un trophée en points, les 14 records de Lewis Hamilton, et six familles autour, carrière, séries, âges, saison, malchance et équipes](docs/records-3.webp)
 
 ### Pensé aussi pour le téléphone
 
@@ -137,7 +135,7 @@ Une carte par graphique, à la couleur du meneur : un grand chiffre, une phrase,
 
 | English | Español | Português |
 |:-:|:-:|:-:|
-| ![Les années sur téléphone, en anglais](docs/telephone-en-8.webp) | ![Les pilotes sur téléphone, en espagnol](docs/telephone-es-7.webp) | ![Les plus longues séries sur téléphone, en portugais](docs/telephone-pt-8.webp) |
+| ![Les années sur téléphone, en anglais](docs/telephone-en-9.webp) | ![Les pilotes sur téléphone, en espagnol](docs/telephone-es-8.webp) | ![Les plus longues séries sur téléphone, en portugais](docs/telephone-pt-9.webp) |
 
 <sub>Photos : [Max Verstappen](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg) et [Lewis Hamilton](https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852498120773%29_%28cropped%29.jpg), Wikimedia Commons, auteur et licence sur la page de chaque fichier.</sub>
 
