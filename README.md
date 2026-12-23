@@ -127,7 +127,7 @@ Un circuit remplace la voiture par son tracé, en relief quand les altitudes son
 
 83 classements rangés en six familles : carrière, séries, âges, saison, malchance, équipes. Chaque record prend la forme qui lui va : une course de monoplaces, des chaînes, une échelle des âges, des anneaux. Des flèches passent de l'un à l'autre.
 
-![Les records : six monoplaces en points vers la ligne d'arrivée, à leur vraie distance au classement des titres mondiaux, et six familles autour](docs/records-4.webp)
+![Les records : six monoplaces en 3D vers la ligne d'arrivée, à leur vraie distance au classement des titres mondiaux, et six familles autour](docs/records-5.webp)
 
 ### Pensé aussi pour le téléphone
 
