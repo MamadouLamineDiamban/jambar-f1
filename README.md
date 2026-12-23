@@ -13,7 +13,7 @@
 
 [English](https://jambar-f1.pages.dev/?lang=en), [العربية](https://jambar-f1.pages.dev/?lang=ar), [Español](https://jambar-f1.pages.dev/?lang=es), [Français](https://jambar-f1.pages.dev/?lang=fr), [Português](https://jambar-f1.pages.dev/?lang=pt)
 
-![Vue d'ensemble : six graphiques autour du globe, chacun s'ouvre en grand, et la sélection se répercute partout](docs/vue-ensemble-11.webp)
+![Vue d'ensemble : six graphiques autour du globe, chacun s'ouvre en grand, et la sélection se répercute partout](docs/vue-ensemble-12.webp)
 
 | 1 172 | 25 993 | 791 | 272 | 26 | 5 |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -105,7 +105,7 @@ Un décor propre à chacun des 26 circuits.
 
 Au centre, une monoplace en 3D. Autour, six familles : pilotes, écuries, duel, circuits, saisons et Grands Prix, chacune avec sa liste complète et sa recherche.
 
-![Les fiches : une monoplace en 3D au centre, pilotes, écuries, duel, circuits, saisons et Grands Prix autour](docs/fiches-8.webp)
+![Les fiches : une monoplace en 3D au centre, pilotes, écuries, duel, circuits, saisons et Grands Prix autour](docs/fiches-9.webp)
 
 Chaque fiche suit le même plan. Le portrait du pilote apparaît derrière la voiture, à la couleur de son écurie, et six blocs s'ouvrent sur place. Chacun a son dessin : un pneu par victoire, un ruban pour le rang au championnat, les monoplaces de l'époque pour les écuries, un point par course face aux coéquipiers.
 
