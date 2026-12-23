@@ -1,17 +1,13 @@
 # Vérification des statistiques
 
-264 contrôles conformes sur 268, 4 à 2 près (départs, voir la note), 0 écart(s). Saisons 1950-2026.
+272 contrôles conformes sur 272, 0 à 2 près (départs, voir la note), 0 écart(s). Saisons 1950-2026.
 
 Note sur les départs : les sources officielles ne s'accordent pas toujours, et l'API ne distingue pas toujours un abandon avant le départ d'un abandon au premier tour. Un écart d'un ou deux départs est classé « à 2 près ».
 
-Références : listes officielles des champions et bilans de carrière (formula1.com, fiches Wikipedia des pilotes et des écuries), titre pilotes 2026 (Al Jazeera, 02/11/2026), titre constructeurs 2026 (formula1.com). Données calculées : API Jolpica.
+Références : listes officielles des champions et bilans de carrière (formula1.com, fiches Wikipedia des pilotes et des écuries), vainqueur, poleman et meilleur tour des Grands Prix (pages de saison de Wikipedia), titre pilotes 2026 (Al Jazeera, 02/11/2026), titre constructeurs 2026 (formula1.com). Données calculées : API Jolpica.
 
 | Statut | Contrôle | Attendu | Calculé |
 |---|---|---|---|
-| À 2 PRÈS | michael_schumacher : starts (fin 2025) | 306 | 307 |
-| À 2 PRÈS | raikkonen : starts (fin 2025) | 349 | 351 |
-| À 2 PRÈS | prost : starts (fin 2025) | 199 | 198 |
-| À 2 PRÈS | lauda : starts (fin 2025) | 171 | 172 |
 | OK | Champion pilotes 1950 | Nino Farina | Nino Farina |
 | OK | Champion pilotes 1951 | Juan Fangio | Juan Fangio |
 | OK | Champion pilotes 1952 | Alberto Ascari | Alberto Ascari |
@@ -166,12 +162,16 @@ Références : listes officielles des champions et bilans de carrière (formula1
 | OK | Titre joue a la manche (2024) | 22 | 22 |
 | OK | Titre joue a la manche (2025) | 24 | 24 |
 | OK | Titre joue a la manche (2026) | 19 | 19 |
+| OK | michael_schumacher : starts (fin 2025) | 306 | 306 |
+| OK | raikkonen : starts (fin 2025) | 349 | 349 |
 | OK | button : starts (fin 2025) | 306 | 306 |
 | OK | vettel : starts (fin 2025) | 299 | 299 |
 | OK | rosberg : starts (fin 2025) | 206 | 206 |
+| OK | prost : starts (fin 2025) | 199 | 199 |
 | OK | senna : starts (fin 2025) | 161 | 161 |
 | OK | piquet : starts (fin 2025) | 204 | 204 |
 | OK | mansell : starts (fin 2025) | 187 | 187 |
+| OK | lauda : starts (fin 2025) | 171 | 171 |
 | OK | hakkinen : starts (fin 2025) | 161 | 161 |
 | OK | damon_hill : starts (fin 2025) | 115 | 115 |
 | OK | stewart : starts (fin 2025) | 99 | 99 |
@@ -276,3 +276,7 @@ Références : listes officielles des champions et bilans de carrière (formula1
 | OK | Victoires par pilote et par saison = classement officiel | 3131 | 0 ecart(s) |
 | OK | Points course + sprint = classement officiel (1991+) | 930 | 0 ecart(s) |
 | OK | Un vainqueur par course | 1172 | 0 course(s) a plusieurs vainqueurs, 0 sans vainqueur (hors 3 victoires partagees officielles : France 1951, Fangio et Fagioli; Argentine 1956, Fangio et Musso; Grande-Bretagne 1957, Moss et Brooks) |
+| OK | Grands Prix presents dans la reference | 1172 | 1172 |
+| OK | Vainqueur de chaque Grand Prix | 1172 | 0 ecart(s) |
+| OK | Poleman de chaque Grand Prix | 1172 | 0 ecart(s) |
+| OK | Meilleur tour de chaque Grand Prix (2004+) | 459 | 0 ecart(s) |
