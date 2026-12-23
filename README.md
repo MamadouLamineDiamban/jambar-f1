@@ -25,15 +25,15 @@
 
 ### Une question, un chiffre, une preuve
 
-Le copilote répond en langage courant, uniquement avec des chiffres calculés sur les données du site. Il connaît aussi le règlement et les raisons de ses changements.
+Le copilote comprend les mots de tous les jours et répond uniquement avec des chiffres calculés sur les données du site. Il connaît aussi le règlement et les raisons de ses changements.
 
 | Un classement | Une comparaison |
 |:-:|:-:|
-| ![Copilote : qui a gagné le plus de courses à Monaco ?](docs/copilote-monaco.webp) | ![Copilote : compare Senna et Prost](docs/copilote-duel.webp) |
+| ![Copilote : qui a gagné le plus de courses à Monaco ?](docs/copilote-monaco-2.webp) | ![Copilote : Senna ou Prost ?](docs/copilote-duel-2.webp) |
 
-| Une règle | Un terme technique |
+| Une règle | Les mots de tous les jours |
 |:-:|:-:|
-| ![Copilote : pourquoi les ravitaillements ont été interdits ?](docs/copilote-ravitaillement.webp) | ![Copilote : c'est quoi le DRS ?](docs/copilote-drs.webp) |
+| ![Copilote : pourquoi les ravitaillements ont été interdits ?](docs/copilote-ravitaillement-2.webp) | ![Copilote : c'est quoi le truc qui s'ouvre à l'arrière ?](docs/copilote-arriere-2.webp) |
 
 ### Cinq langues, copilote compris
 
@@ -43,9 +43,9 @@ Français, anglais, espagnol, portugais et arabe, où toute la page se lit de dr
 
 | English | Español |
 |:-:|:-:|
-| ![Copilote en anglais](docs/copilote-en.webp) | ![Copilote en espagnol](docs/copilote-es.webp) |
+| ![Copilote en anglais](docs/copilote-en-2.webp) | ![Copilote en espagnol](docs/copilote-es-2.webp) |
 | **Português** | **العربية** |
-| ![Copilote en portugais](docs/copilote-pt.webp) | ![Copilote en arabe](docs/copilote-ar.webp) |
+| ![Copilote en portugais](docs/copilote-pt-2.webp) | ![Copilote en arabe](docs/copilote-ar-2.webp) |
 
 ### Des graphiques qui se répondent
 
