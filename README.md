@@ -125,11 +125,11 @@ Un circuit remplace la voiture par son tracé, en relief quand les altitudes son
 
 ### Les records
 
-83 classements rangés par famille : carrière, efficacité, séries, âges, malchance, saison, courses, équipes. Des flèches passent de l'un à l'autre.
+83 classements rangés en six familles : carrière, séries, âges, saison, malchance, équipes. Chaque record prend la forme qui lui va : des marches, des chaînes, une échelle des âges, une grille de départ. Des flèches passent de l'un à l'autre.
 
-![Les dix meilleures saisons en nombre de victoires, de Verstappen 2023 à Hamilton 2020](docs/records-1.webp)
+![Les records : Lewis Hamilton au centre avec ses 14 records, et six familles autour, carrière, séries, âges, saison, malchance et équipes](docs/records-2.webp)
 
-<sub>Photos : [Max Verstappen](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg), [Michael Schumacher](https://commons.wikimedia.org/wiki/File:GP_Imola2005_Podium_%28Michael_Schumacher%29.jpg), [Sebastian Vettel](https://commons.wikimedia.org/wiki/File:Sebastian_Vettel_2015_Malaysia_podium_1.jpg) et [Lewis Hamilton](https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852498120773%29_%28cropped%29.jpg), Wikimedia Commons, auteur et licence sur la page de chaque fichier.</sub>
+<sub>Photo : [Lewis Hamilton](https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852498120773%29_%28cropped%29.jpg), Wikimedia Commons, auteur et licence sur la page du fichier.</sub>
 
 ### Pensé aussi pour le téléphone
 
