@@ -105,21 +105,21 @@ Un décor propre à chacun des 26 circuits.
 
 Au centre, une monoplace en 3D. Autour, six familles : pilotes, écuries, duel, circuits, saisons et Grands Prix, chacune avec sa liste complète et sa recherche.
 
-![Les fiches : une monoplace en 3D au centre, pilotes, écuries, duel, circuits, saisons et Grands Prix autour](docs/fiches-10.webp)
+![Les fiches : une monoplace en 3D au centre, pilotes, écuries, duel, circuits, saisons et Grands Prix autour](docs/fiches-11.webp)
 
 Chaque fiche suit le même plan. Le portrait du pilote apparaît derrière la voiture, à la couleur de son écurie, et six blocs s'ouvrent sur place. Chacun a son dessin : un pneu par victoire, un ruban pour le rang au championnat, les monoplaces de l'époque pour les écuries, un point par course face aux coéquipiers.
 
-![Fiche d'Ayrton Senna : portrait derrière la monoplace, et six blocs autour](docs/fiche-senna-11.webp)
+![Fiche d'Ayrton Senna : portrait derrière la monoplace, et six blocs autour](docs/fiche-senna-12.webp)
 
 Le duel met deux pilotes face à face, sur toute leur carrière puis sur leurs seules courses communes.
 
-![Duel entre Senna et Prost](docs/duel-11.webp)
+![Duel entre Senna et Prost](docs/duel-12.webp)
 
 Un circuit remplace la voiture par son tracé, en relief quand les altitudes sont mesurées. Un bouton mène au tour complet. Ses vainqueurs forment un drapeau, une case par édition, et la grille de départ montre d'où l'on gagne.
 
-![Fiche de Spa-Francorchamps : tracé en relief, vainqueurs, écuries, vitesse sur le tour](docs/fiche-spa-10.webp)
+![Fiche de Spa-Francorchamps : tracé en relief, vainqueurs, écuries, vitesse sur le tour](docs/fiche-spa-11.webp)
 
-![La liste des circuits, avec le tracé choisi à côté](docs/fiches-circuits-8.webp)
+![La liste des circuits, avec le tracé choisi à côté](docs/fiches-circuits-9.webp)
 
 <sub>Photos : [Andrea Kimi Antonelli](https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010_%28cropped2%29.jpg), [Max Verstappen](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg), [George Russell](https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3019_%28cropped%29.jpg), [Lando Norris](https://commons.wikimedia.org/wiki/File:2026-08-22_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2551_%28cropped%29.jpg), [Ayrton Senna](https://commons.wikimedia.org/wiki/File:Senna_1992_Monaco_cropped_2.jpg), [Alain Prost](https://commons.wikimedia.org/wiki/File:Alain_Prost_in_1985_%28cropped%29.jpg), [Michael Schumacher](https://commons.wikimedia.org/wiki/File:GP_Imola2005_Podium_%28Michael_Schumacher%29.jpg) et [Lewis Hamilton](https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852498120773%29_%28cropped%29.jpg), Wikimedia Commons, auteur et licence sur la page de chaque fichier.</sub>
 
@@ -127,7 +127,13 @@ Un circuit remplace la voiture par son tracé, en relief quand les altitudes son
 
 83 classements rangés en six familles : carrière, séries, âges, saison, malchance, équipes. Chaque record prend la forme qui lui va : une course de monoplaces, des chaînes, une échelle des âges, des anneaux. Des flèches passent de l'un à l'autre.
 
-![Les records : trois monoplaces en 3D vers la ligne d'arrivée, à leur vraie distance au classement des titres mondiaux, et six familles autour](docs/records-9.webp)
+![Les records : trois monoplaces en 3D vers la ligne d'arrivée, à leur vraie distance au classement des titres mondiaux, et six familles autour](docs/records-10.webp)
+
+### En carte ou en tableau de bord
+
+Les trois onglets existent aussi en page classique, à faire défiler, un graphique par ligne. Un bouton passe d'une présentation à l'autre sans changer de page.
+
+![Monza en tableau de bord : tous les vainqueurs du circuit, de 1950 à 2026](docs/tableau-de-bord-1.webp)
 
 ### Pensé aussi pour le téléphone
 
