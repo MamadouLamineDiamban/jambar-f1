@@ -99,21 +99,25 @@ Le même tour, vu derrière la voiture, dans un décor propre à chacun des 26 c
 
 ### Les fiches : pilotes, écuries, circuits, saisons et duels
 
-Au centre, une monoplace en 3D entourée des 77 saisons : chaque bloc prend la couleur de l'écurie du champion, et sa hauteur dit la part des courses qu'il a gagnées. La voiture change de livrée selon le pilote ou l'écurie que l'on regarde.
+Au centre, une monoplace dessinée en points. Autour, six familles : pilotes, écuries, duel, circuits, saisons et Grands Prix, chacune avec sa liste complète et sa recherche.
 
-![Les fiches : une monoplace en 3D au centre des 77 saisons, et cinq familles autour](docs/fiches-1.webp)
+![Les fiches : une monoplace dessinée en points au centre, pilotes, écuries, duel, circuits, saisons et Grands Prix autour](docs/fiches-2.webp)
 
-Dans la famille des circuits, elle parcourt le tracé choisi.
+Chaque fiche suit le même plan. Le portrait du pilote apparaît derrière la voiture, à la couleur de son écurie, et six blocs s'ouvrent sur place : saisons, rang au championnat, écuries, circuits, coéquipiers, chiffres.
 
-![Les circuits : la monoplace sur le tracé d'Abu Dhabi, au milieu des saisons](docs/fiches-circuits-1.webp)
+![Fiche d'Ayrton Senna : portrait derrière la monoplace, et six blocs autour](docs/fiche-senna-3.webp)
 
-Chaque fiche détaille ensuite une carrière, et le duel met deux pilotes face à face.
+Le duel met deux pilotes face à face, sur toute leur carrière puis sur leurs seules courses communes.
 
-![Fiche d'Ayrton Senna](docs/fiche-senna-2.webp)
+![Duel entre Senna et Prost](docs/duel-3.webp)
 
-![Duel entre Senna et Prost](docs/duel-2.webp)
+Un circuit remplace la voiture par son tracé, en relief quand les altitudes sont mesurées.
 
-<sub>Photos : [Andrea Kimi Antonelli](https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010_%28cropped2%29.jpg), [Max Verstappen](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg), [George Russell](https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3019_%28cropped%29.jpg), [Lando Norris](https://commons.wikimedia.org/wiki/File:2026-08-22_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2551_%28cropped%29.jpg), [Ayrton Senna](https://commons.wikimedia.org/wiki/File:Senna_1992_Monaco_cropped_2.jpg), [Alain Prost](https://commons.wikimedia.org/wiki/File:Alain_Prost_in_1985_%28cropped%29.jpg), [Lewis Hamilton](https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852498120773%29_%28cropped%29.jpg), [Nico Rosberg](https://commons.wikimedia.org/wiki/File:Nico_Rosberg_2016_Malaysia_1.jpg), [Sebastian Vettel](https://commons.wikimedia.org/wiki/File:Sebastian_Vettel_2015_Malaysia_podium_1.jpg) et [Fernando Alonso](https://commons.wikimedia.org/wiki/File:Alonso,_2005_San_Marino_Grand_Prix_Podium.JPG), Wikimedia Commons, auteur et licence sur la page de chaque fichier.</sub>
+![Fiche de Spa-Francorchamps : tracé en relief, vainqueurs, écuries, vitesse sur le tour](docs/fiche-spa-1.webp)
+
+![La liste des circuits, avec le tracé choisi à côté](docs/fiches-circuits-2.webp)
+
+<sub>Photos : [Andrea Kimi Antonelli](https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010_%28cropped2%29.jpg), [Max Verstappen](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg), [George Russell](https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3019_%28cropped%29.jpg), [Lando Norris](https://commons.wikimedia.org/wiki/File:2026-08-22_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2551_%28cropped%29.jpg), [Ayrton Senna](https://commons.wikimedia.org/wiki/File:Senna_1992_Monaco_cropped_2.jpg), [Alain Prost](https://commons.wikimedia.org/wiki/File:Alain_Prost_in_1985_%28cropped%29.jpg), [Michael Schumacher](https://commons.wikimedia.org/wiki/File:GP_Imola2005_Podium_%28Michael_Schumacher%29.jpg), [Lewis Hamilton](https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852498120773%29_%28cropped%29.jpg) et [Kimi Räikkönen](https://commons.wikimedia.org/wiki/File:Kimi_Raikkonen_2017_Malaysia_2.jpg), Wikimedia Commons, auteur et licence sur la page de chaque fichier.</sub>
 
 ### Pensé aussi pour le téléphone
 
