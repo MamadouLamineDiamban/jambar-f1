@@ -117,7 +117,7 @@ Le duel met deux pilotes face à face, sur toute leur carrière puis sur leurs s
 
 Un circuit remplace la voiture par son tracé, en relief quand les altitudes sont mesurées. Un bouton mène au tour complet. Ses vainqueurs forment un drapeau, une case par édition, et la grille de départ montre d'où l'on gagne.
 
-![Fiche de Spa-Francorchamps : tracé en relief, vainqueurs, écuries, vitesse sur le tour](docs/fiche-spa-11.webp)
+![Fiche de Spa-Francorchamps : tracé en relief, vainqueurs, écuries, vitesse sur le tour](docs/fiche-spa-12.webp)
 
 ![La liste des circuits, avec le tracé choisi à côté](docs/fiches-circuits-9.webp)
 
@@ -141,7 +141,7 @@ Une carte par graphique, à la couleur du meneur : un grand chiffre, une phrase,
 
 | English | Español | Português |
 |:-:|:-:|:-:|
-| ![Les années sur téléphone, en anglais](docs/telephone-en-9.webp) | ![Les pilotes sur téléphone, en espagnol](docs/telephone-es-8.webp) | ![Les plus longues séries sur téléphone, en portugais](docs/telephone-pt-9.webp) |
+| ![Les années sur téléphone, en anglais](docs/telephone-en-10.webp) | ![Les pilotes sur téléphone, en espagnol](docs/telephone-es-9.webp) | ![Les plus longues séries sur téléphone, en portugais](docs/telephone-pt-10.webp) |
 
 <sub>Photos : [Max Verstappen](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg) et [Lewis Hamilton](https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852498120773%29_%28cropped%29.jpg), Wikimedia Commons, auteur et licence sur la page de chaque fichier.</sub>
 
