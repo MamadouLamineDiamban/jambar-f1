@@ -91,9 +91,13 @@ Français, anglais, espagnol, portugais et arabe, où toute la page se lit de dr
 
 Un tour réel, mesuré sur la voiture : vitesse, freinages, rapports et relief.
 
-![Spa-Francorchamps en 3D, coloré selon la vitesse](docs/circuit-spa-2.webp)
+![Spa-Francorchamps en relief, coloré selon la vitesse, avec le nom des virages](docs/circuit-spa-3.webp)
 
-Le même tour, vu derrière la voiture, dans un décor propre à chacun des 26 circuits.
+Le même tour, vu derrière la voiture : virage à venir, vitesse, rapport, frein et DRS.
+
+![Le Raidillon de l'Eau Rouge vu derrière la voiture, avec le relevé du tour](docs/suivi-voiture-4.webp)
+
+Un décor propre à chacun des 26 circuits.
 
 ![La voiture suivie à Monza, Suzuka, Spa-Francorchamps et Spielberg](docs/suivi-voiture-3.webp)
 
