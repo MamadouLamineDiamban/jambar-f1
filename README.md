@@ -105,7 +105,7 @@ Un décor propre à chacun des 26 circuits.
 
 Au centre, une monoplace en 3D fait le tour d'un circuit. Autour, six familles : pilotes, écuries, duel, circuits, saisons et Grands Prix, chacune avec sa liste complète et sa recherche.
 
-![Les fiches : une monoplace en 3D sur un circuit au centre, pilotes, écuries, duel, circuits, saisons et Grands Prix autour](docs/fiches-12.webp)
+![Les fiches : une monoplace en 3D sur un circuit au centre, pilotes, écuries, duel, circuits, saisons et Grands Prix autour](docs/fiches-13.webp)
 
 Chaque fiche suit le même plan. Le portrait du pilote apparaît derrière la voiture, à la couleur de son écurie, et six blocs s'ouvrent sur place. Chacun a son dessin : un pneu par victoire, un ruban pour le rang au championnat, les monoplaces de l'époque pour les écuries, un point par course face aux coéquipiers.
 
