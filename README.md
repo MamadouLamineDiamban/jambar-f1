@@ -95,7 +95,7 @@ Un tour réel, mesuré sur la voiture : vitesse, freinages, rapports et relief.
 
 Le même tour, vu derrière la voiture : virage à venir, vitesse, rapport, frein et DRS.
 
-![Le Raidillon de l'Eau Rouge vu derrière la voiture, avec le relevé du tour](docs/suivi-voiture-5.webp)
+![Le Raidillon de l'Eau Rouge vu derrière la voiture, avec le relevé du tour](docs/suivi-voiture-6.webp)
 
 Un décor propre à chacun des 26 circuits.
 
