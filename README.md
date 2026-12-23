@@ -111,9 +111,9 @@ Le duel met deux pilotes face à face, sur toute leur carrière puis sur leurs s
 
 ![Duel entre Senna et Prost](docs/duel-5.webp)
 
-Chaque circuit mesuré s'ouvre sur sa propre image, tirée de la scène 3D. Un bouton mène au tour complet. Ses vainqueurs forment un drapeau, une case par édition, et la grille de départ montre d'où l'on gagne.
+Un circuit remplace la voiture par son tracé, en relief quand les altitudes sont mesurées. Un bouton mène au tour complet. Ses vainqueurs forment un drapeau, une case par édition, et la grille de départ montre d'où l'on gagne.
 
-![Fiche de Spa-Francorchamps : la voiture en piste au centre, vainqueurs, écuries, vitesse sur le tour](docs/fiche-spa-3.webp)
+![Fiche de Spa-Francorchamps : tracé en relief, vainqueurs, écuries, vitesse sur le tour](docs/fiche-spa-4.webp)
 
 ![La liste des circuits, avec le tracé choisi à côté](docs/fiches-circuits-3.webp)
 
