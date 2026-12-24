@@ -99,7 +99,7 @@ Les 1 172 Grands Prix depuis 1950, un par un. À partir de 1996, la course est r
 
 ![Les places de chaque pilote, du départ à l'arrivée : un bloc à cinq moments de la course, reliés par des rubans aux couleurs des écuries](docs/places-1.webp)
 
-![Suzuka 1988 : la grille, les 26 voitures au départ, les places gagnées et les abandons, tour après tour](docs/grand-prix-1988-1.webp)
+![Suzuka 1988 : la grille, les 26 voitures au départ, les places gagnées et les abandons, tour après tour](docs/grand-prix-1988-2.webp)
 
 ### Un tour de circuit en 3D
 
