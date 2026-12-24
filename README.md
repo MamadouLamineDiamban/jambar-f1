@@ -93,9 +93,11 @@ Français, anglais, espagnol, portugais et arabe, où toute la page se lit de dr
 
 ### Revivre un Grand Prix
 
-591 courses rejouées tour par tour, de 1996 à 2026 : les voitures sur le circuit, l'écart entre les deux premiers, qui a mené, les passages au stand. Entre deux passages sur la ligne, la place des voitures est estimée à partir des temps au tour.
+591 courses rejouées tour par tour, de 1996 à 2026 : les voitures sur le circuit, l'écart entre les deux premiers, qui a mené, les passages au stand, les places gagnées, les abandons. Le nom de la course ouvre toutes les autres, année par année. Entre deux passages sur la ligne, la place des voitures est estimée à partir des temps au tour.
 
-![Abu Dhabi 2021 rejoué : les voitures sur le circuit au 32e tour, la frise des tours en tête et six blocs autour](docs/grand-prix-1.webp)
+![Abu Dhabi 2021 rejoué : les voitures sur le circuit au 32e tour, la frise des tours en tête et six blocs autour](docs/grand-prix-2.webp)
+
+![Les places de chaque pilote, du départ à l'arrivée : un bloc à cinq moments de la course, reliés par des rubans aux couleurs des écuries](docs/places-1.webp)
 
 ### Un tour de circuit en 3D
 
