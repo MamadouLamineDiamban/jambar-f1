@@ -37,7 +37,7 @@ Le copilote comprend les mots de tous les jours et répond uniquement avec des c
 
 | Une règle | Les mots de tous les jours |
 |:-:|:-:|
-| ![Copilote : pourquoi les ravitaillements ont été interdits ?](docs/copilote-ravitaillement-4.webp) | ![Copilote : c'est quoi le truc qui s'ouvre à l'arrière ?](docs/copilote-arriere-4.webp) |
+| ![Copilote : pourquoi les ravitaillements ont été interdits ?](docs/copilote-ravitaillement-5.webp) | ![Copilote : c'est quoi le truc qui s'ouvre à l'arrière ?](docs/copilote-arriere-4.webp) |
 
 ### Cinq langues, copilote compris
 
