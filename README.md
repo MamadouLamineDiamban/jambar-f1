@@ -27,9 +27,13 @@
 
 Le copilote comprend les mots de tous les jours et répond uniquement avec des chiffres calculés sur les données du site. Il connaît aussi le règlement et les raisons de ses changements.
 
-| Un classement | Une comparaison |
+| Un classement | Un podium |
 |:-:|:-:|
-| ![Copilote : qui a gagné le plus de courses à Monaco ?](docs/copilote-monaco-3.webp) | ![Copilote : Senna ou Prost ?](docs/copilote-duel-3.webp) |
+| ![Copilote : qui a le plus gagné ?](docs/copilote-classement-1.webp) | ![Copilote : podium de Monza 2023](docs/copilote-podium-1.webp) |
+
+| Une grille de départ | Une carrière, saison par saison |
+|:-:|:-:|
+| ![Copilote : grille de départ de Monaco 2024](docs/copilote-grille-1.webp) | ![Copilote : victoires de Hamilton par saison](docs/copilote-saisons-1.webp) |
 
 | Une règle | Les mots de tous les jours |
 |:-:|:-:|
@@ -43,9 +47,9 @@ Français, anglais, espagnol, portugais et arabe, où toute la page se lit de dr
 
 | English | Español |
 |:-:|:-:|
-| ![Copilote en anglais](docs/copilote-en-3.webp) | ![Copilote en espagnol](docs/copilote-es-3.webp) |
+| ![Copilote en anglais](docs/copilote-en-4.webp) | ![Copilote en espagnol](docs/copilote-es-4.webp) |
 | **Português** | **العربية** |
-| ![Copilote en portugais](docs/copilote-pt-3.webp) | ![Copilote en arabe](docs/copilote-ar-3.webp) |
+| ![Copilote en portugais](docs/copilote-pt-4.webp) | ![Copilote en arabe](docs/copilote-ar-4.webp) |
 
 ### Des graphiques qui se répondent
 
