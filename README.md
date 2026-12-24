@@ -2,7 +2,7 @@
 
 # JAMBAR F1
 
-**Toute l'histoire de la Formule 1, de 1950 à 2026, collectée, vérifiée et rendue explorable.**
+**Toute l'histoire de la Formule 1, de 1950 à aujourd'hui, collectée, vérifiée et rendue explorable.**
 
 ![Python](https://img.shields.io/badge/Python-3776AB)
 ![pandas](https://img.shields.io/badge/pandas-150458)
@@ -13,7 +13,7 @@
 
 [English](https://jambar-f1.pages.dev/?lang=en), [العربية](https://jambar-f1.pages.dev/?lang=ar), [Español](https://jambar-f1.pages.dev/?lang=es), [Français](https://jambar-f1.pages.dev/?lang=fr), [Português](https://jambar-f1.pages.dev/?lang=pt)
 
-![Vue d'ensemble : six graphiques autour du globe, chacun s'ouvre en grand, et la sélection se répercute partout](docs/vue-ensemble-14.webp)
+![Vue d'ensemble : six graphiques autour du globe, chacun s'ouvre en grand, et la sélection se répercute partout](docs/vue-ensemble-15.webp)
 
 | 1 172 | 25 993 | 791 | 272 | 26 | 5 |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -93,11 +93,13 @@ Français, anglais, espagnol, portugais et arabe, où toute la page se lit de dr
 
 ### Revivre un Grand Prix
 
-591 courses rejouées tour par tour, de 1996 à 2026 : les voitures sur le circuit, l'écart entre les deux premiers, qui a mené, les passages au stand, les places gagnées, les abandons. Le nom de la course ouvre toutes les autres, année par année. Entre deux passages sur la ligne, la place des voitures est estimée à partir des temps au tour.
+Les 1 172 Grands Prix depuis 1950, un par un. À partir de 1996, la course est rejouée tour par tour : les voitures sur le circuit, l'écart entre les deux premiers, qui a mené, les passages au stand, les places gagnées. Avant, la grille, l'arrivée, et le tour et la raison de chaque abandon. Le nom de la course ouvre toutes les autres, année par année. Entre deux passages sur la ligne, la place des voitures est estimée à partir des temps au tour.
 
 ![Abu Dhabi 2021 rejoué : les voitures sur le circuit au 32e tour, la frise des tours en tête et six blocs autour](docs/grand-prix-2.webp)
 
 ![Les places de chaque pilote, du départ à l'arrivée : un bloc à cinq moments de la course, reliés par des rubans aux couleurs des écuries](docs/places-1.webp)
+
+![Suzuka 1988 : la grille, les 26 voitures au départ, les places gagnées et les abandons, tour après tour](docs/grand-prix-1988-1.webp)
 
 ### Un tour de circuit en 3D
 
@@ -131,6 +133,10 @@ De coéquipier en coéquipier, une route relie deux pilotes qui n'ont jamais cou
 
 ![De Senna à Verstappen par quatre coéquipiers : une route aux couleurs des écuries, un portrait à chaque étape](docs/coequipiers-1.webp)
 
+Les points d'aujourd'hui s'appliquent à toutes les saisons d'avant 2010. Sept titres changent de mains, dont celui de 1988, qui passe de Senna à Prost.
+
+![La saison 1988 avec les points d'aujourd'hui : Prost champion à la place de Senna](docs/points-1988-1.webp)
+
 Un circuit remplace la voiture par son tracé, en relief quand les altitudes sont mesurées. Un bouton mène au tour complet. Ses vainqueurs forment un drapeau, une case par édition, et la grille de départ montre d'où l'on gagne.
 
 ![Fiche de Spa-Francorchamps : tracé en relief, vainqueurs, écuries, vitesse sur le tour](docs/fiche-spa-14.webp)
@@ -141,7 +147,7 @@ Une frise des années remet chaque ancien tracé à l'échelle, autour du circui
 
 ![La liste des circuits, avec le tracé choisi à côté](docs/fiches-circuits-11.webp)
 
-<sub>Photos : [Andrea Kimi Antonelli](https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010_%28cropped2%29.jpg), [Max Verstappen](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg), [George Russell](https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3019_%28cropped%29.jpg), [Lando Norris](https://commons.wikimedia.org/wiki/File:2026-08-22_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2551_%28cropped%29.jpg), [Ayrton Senna](https://commons.wikimedia.org/wiki/File:Senna_1992_Monaco_cropped_2.jpg), [Alain Prost](https://commons.wikimedia.org/wiki/File:Alain_Prost_in_1985_%28cropped%29.jpg), [Michael Schumacher](https://commons.wikimedia.org/wiki/File:GP_Imola2005_Podium_%28Michael_Schumacher%29.jpg), [Lewis Hamilton](https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852498120773%29_%28cropped%29.jpg), [Carlos Sainz](https://commons.wikimedia.org/wiki/File:2019_Formula_One_tests_Barcelona,_Sainz_%2847251966861%29.jpg), [Damon Hill](https://commons.wikimedia.org/wiki/File:Damon_Hill_in_the_paddock_before_the_1993_British_Grand_Prix_%2832873541593%29_%28cropped%29.jpg), [Jacques Villeneuve](https://commons.wikimedia.org/wiki/File:Jacques_Villeneuve_at_Mont-Tremblant_2010_01.jpg), [Jenson Button](https://commons.wikimedia.org/wiki/File:Jenson_Button_2009.jpg), [Sergio Pérez](https://commons.wikimedia.org/wiki/File:2019_Formula_One_tests_Barcelona,_P%C3%A9rez_%2847200017422%29.jpg), [Jackie Stewart](https://commons.wikimedia.org/wiki/File:Anefo_922-5524_Jackie_Stewart,_Prins_Bernhard_Zandvoort_21.06.1969_crop.jpg) et [Juan Manuel Fangio](https://commons.wikimedia.org/wiki/File:Juan_Manuel_Fangio.jpg), Wikimedia Commons, auteur et licence sur la page de chaque fichier.</sub>
+<sub>Photos : [Gerhard Berger](https://commons.wikimedia.org/wiki/File:Gerhard_Berger_1991USA_%28cropped%29.jpg), [Andrea Kimi Antonelli](https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010_%28cropped2%29.jpg), [Max Verstappen](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg), [George Russell](https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3019_%28cropped%29.jpg), [Lando Norris](https://commons.wikimedia.org/wiki/File:2026-08-22_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2551_%28cropped%29.jpg), [Ayrton Senna](https://commons.wikimedia.org/wiki/File:Senna_1992_Monaco_cropped_2.jpg), [Alain Prost](https://commons.wikimedia.org/wiki/File:Alain_Prost_in_1985_%28cropped%29.jpg), [Michael Schumacher](https://commons.wikimedia.org/wiki/File:GP_Imola2005_Podium_%28Michael_Schumacher%29.jpg), [Lewis Hamilton](https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852498120773%29_%28cropped%29.jpg), [Carlos Sainz](https://commons.wikimedia.org/wiki/File:2019_Formula_One_tests_Barcelona,_Sainz_%2847251966861%29.jpg), [Damon Hill](https://commons.wikimedia.org/wiki/File:Damon_Hill_in_the_paddock_before_the_1993_British_Grand_Prix_%2832873541593%29_%28cropped%29.jpg), [Jacques Villeneuve](https://commons.wikimedia.org/wiki/File:Jacques_Villeneuve_at_Mont-Tremblant_2010_01.jpg), [Jenson Button](https://commons.wikimedia.org/wiki/File:Jenson_Button_2009.jpg), [Sergio Pérez](https://commons.wikimedia.org/wiki/File:2019_Formula_One_tests_Barcelona,_P%C3%A9rez_%2847200017422%29.jpg), [Jackie Stewart](https://commons.wikimedia.org/wiki/File:Anefo_922-5524_Jackie_Stewart,_Prins_Bernhard_Zandvoort_21.06.1969_crop.jpg) et [Juan Manuel Fangio](https://commons.wikimedia.org/wiki/File:Juan_Manuel_Fangio.jpg), Wikimedia Commons, auteur et licence sur la page de chaque fichier.</sub>
 
 ### Les records
 
@@ -161,7 +167,7 @@ Une carte par graphique, à la couleur du meneur : un grand chiffre, une phrase,
 
 | English | Español | Português |
 |:-:|:-:|:-:|
-| ![Les années sur téléphone, en anglais](docs/telephone-en-12.webp) | ![Les pilotes sur téléphone, en espagnol](docs/telephone-es-11.webp) | ![Les plus longues séries sur téléphone, en portugais](docs/telephone-pt-12.webp) |
+| ![Les années sur téléphone, en anglais](docs/telephone-en-13.webp) | ![Les pilotes sur téléphone, en espagnol](docs/telephone-es-12.webp) | ![Les plus longues séries sur téléphone, en portugais](docs/telephone-pt-13.webp) |
 
 <sub>Photos : [Max Verstappen](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg) et [Lewis Hamilton](https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852498120773%29_%28cropped%29.jpg), Wikimedia Commons, auteur et licence sur la page de chaque fichier.</sub>
 
@@ -172,6 +178,7 @@ Une carte par graphique, à la couleur du meneur : un grand chiffre, une phrase,
 | **Collecter** | Historique complet depuis 1950 et télémétrie de 26 circuits, avec reprise sur erreur : une réponse incomplète n'est jamais enregistrée. |
 | **Contrôler** | Types, plages et unicité vérifiés avant tout calcul ; tests automatiques à chaque modification. |
 | **Valider** | [272 contrôles](docs/verification.md) contre les références officielles, tous exacts. Vainqueur, pole et meilleur tour des 1 172 Grands Prix comparés un par un à une seconde source. |
+| **Mettre à jour** | Après chaque Grand Prix, les résultats sont collectés, contrôlés puis publiés automatiquement. Au moindre écart, rien ne part en ligne. |
 | **Traiter les biais** | Barème de points unique pour comparer les époques, casses mécaniques retirées des duels entre coéquipiers, courses manquées comptées comme dans les statistiques officielles. |
 | **Modéliser** | Force relative des pilotes, course après course, et pic de carrière sur trois saisons. |
 | **Raconter** | Une vue d'ensemble où chaque chiffre s'ouvre sur son graphique, des filtres qui se répercutent partout, des circuits en 3D et un copilote qui ne répond qu'avec des chiffres calculés. |
