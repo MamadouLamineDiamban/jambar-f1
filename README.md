@@ -29,11 +29,11 @@ Le copilote comprend les mots de tous les jours et répond uniquement avec des c
 
 | Un classement | Une comparaison |
 |:-:|:-:|
-| ![Copilote : qui a gagné le plus de courses à Monaco ?](docs/copilote-monaco-2.webp) | ![Copilote : Senna ou Prost ?](docs/copilote-duel-2.webp) |
+| ![Copilote : qui a gagné le plus de courses à Monaco ?](docs/copilote-monaco-3.webp) | ![Copilote : Senna ou Prost ?](docs/copilote-duel-3.webp) |
 
 | Une règle | Les mots de tous les jours |
 |:-:|:-:|
-| ![Copilote : pourquoi les ravitaillements ont été interdits ?](docs/copilote-ravitaillement-3.webp) | ![Copilote : c'est quoi le truc qui s'ouvre à l'arrière ?](docs/copilote-arriere-3.webp) |
+| ![Copilote : pourquoi les ravitaillements ont été interdits ?](docs/copilote-ravitaillement-4.webp) | ![Copilote : c'est quoi le truc qui s'ouvre à l'arrière ?](docs/copilote-arriere-4.webp) |
 
 ### Cinq langues, copilote compris
 
@@ -43,9 +43,9 @@ Français, anglais, espagnol, portugais et arabe, où toute la page se lit de dr
 
 | English | Español |
 |:-:|:-:|
-| ![Copilote en anglais](docs/copilote-en-2.webp) | ![Copilote en espagnol](docs/copilote-es-2.webp) |
+| ![Copilote en anglais](docs/copilote-en-3.webp) | ![Copilote en espagnol](docs/copilote-es-3.webp) |
 | **Português** | **العربية** |
-| ![Copilote en portugais](docs/copilote-pt-2.webp) | ![Copilote en arabe](docs/copilote-ar-2.webp) |
+| ![Copilote en portugais](docs/copilote-pt-3.webp) | ![Copilote en arabe](docs/copilote-ar-3.webp) |
 
 ### Des graphiques qui se répondent
 
