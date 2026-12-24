@@ -15,7 +15,7 @@
 
 ![Vue d'ensemble : six graphiques autour du globe, chacun s'ouvre en grand, et la sélection se répercute partout](docs/vue-ensemble-15.webp)
 
-| 1 172 | 25 993 | 791 | 272 | 26 | 5 |
+| 1 172 | 26 007 | 793 | 275 | 26 | 5 |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | Grands Prix | résultats | pilotes | contrôles officiels | circuits en 3D | langues |
 
@@ -61,7 +61,7 @@ Français, anglais, espagnol, portugais et arabe, où toute la page se lit de dr
 
 ![L'année 2023 de Max Verstappen, course par course, ouverte sur le graphique](docs/detail-7.webp)
 
-**Les pilotes.** Leur carrière saison par saison, avec les titres et la part des départs gagnés. Les 791 pilotes sont accessibles, en faisant défiler ou en cherchant un nom.
+**Les pilotes.** Leur carrière saison par saison, avec les titres et la part des départs gagnés. Les 793 pilotes sont accessibles, en faisant défiler ou en cherchant un nom.
 
 ![Les carrières des cinq pilotes les plus victorieux](docs/carrieres-7.webp)
 
@@ -177,7 +177,7 @@ Une carte par graphique, à la couleur du meneur : un grand chiffre, une phrase,
 |---|---|
 | **Collecter** | Historique complet depuis 1950 et télémétrie de 26 circuits, avec reprise sur erreur : une réponse incomplète n'est jamais enregistrée. |
 | **Contrôler** | Types, plages et unicité vérifiés avant tout calcul ; tests automatiques à chaque modification. |
-| **Valider** | [272 contrôles](docs/verification.md) contre les références officielles, tous exacts. Vainqueur, pole et meilleur tour des 1 172 Grands Prix comparés un par un à une seconde source. |
+| **Valider** | [275 contrôles](docs/verification.md) contre les références officielles, tous exacts. Vainqueur, pole et meilleur tour des 1 172 Grands Prix comparés un par un à une seconde source. Grilles, tours, issues et temps des 26 007 résultats recoupés avec F1DB, 797 valeurs corrigées. |
 | **Mettre à jour** | Après chaque Grand Prix, les résultats sont collectés, contrôlés puis publiés automatiquement. Au moindre écart, rien ne part en ligne. |
 | **Traiter les biais** | Barème de points unique pour comparer les époques, casses mécaniques retirées des duels entre coéquipiers, courses manquées comptées comme dans les statistiques officielles. |
 | **Modéliser** | Force relative des pilotes, course après course, et pic de carrière sur trois saisons. |
@@ -209,7 +209,7 @@ python -m src.data.process_f1_data      # tables Parquet validées
 
 ## Sources
 
-Résultats : [Jolpica](https://github.com/jolpica/jolpica-f1). Télémétrie : [FastF1](https://github.com/theOehrly/Fast-F1). Tracés : [bacinger/f1-circuits](https://github.com/bacinger/f1-circuits), [f1-circuits-svg](https://github.com/julesr0y/f1-circuits-svg) (CC BY 4.0). Longueurs des tracés et engagements : [F1DB](https://github.com/f1db/f1db) (CC BY 4.0). Fond de carte : Natural Earth. Drapeaux : [country-flag-icons](https://github.com/catamphetamine/country-flag-icons). Photos : Wikimedia Commons, créditées sur chaque fiche.
+Résultats : [Jolpica](https://github.com/jolpica/jolpica-f1). Télémétrie : [FastF1](https://github.com/theOehrly/Fast-F1). Tracés : [bacinger/f1-circuits](https://github.com/bacinger/f1-circuits), [f1-circuits-svg](https://github.com/julesr0y/f1-circuits-svg) (CC BY 4.0). Longueurs des tracés, engagements et valeurs corrigées : [F1DB](https://github.com/f1db/f1db) (CC BY 4.0). Fond de carte : Natural Earth. Drapeaux : [country-flag-icons](https://github.com/catamphetamine/country-flag-icons). Photos : Wikimedia Commons, créditées sur chaque fiche.
 
 ---
 

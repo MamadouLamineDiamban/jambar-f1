@@ -1,6 +1,6 @@
 # Vérification des statistiques
 
-272 contrôles conformes sur 272, 0 à 2 près (départs, voir la note), 0 écart(s). Saisons 1950-2026.
+275 contrôles conformes sur 275, 0 à 2 près (départs, voir la note), 0 écart(s). Saisons 1950-2026.
 
 Note sur les départs : les sources officielles ne s'accordent pas toujours, et l'API ne distingue pas toujours un abandon avant le départ d'un abandon au premier tour. Un écart d'un ou deux départs est classé « à 2 près ».
 
@@ -274,9 +274,12 @@ Références : listes officielles des champions et bilans de carrière (formula1
 | OK | matra : wins (fin 2025) | 9 | 9 |
 | OK | matra : titles (fin 2025) | 1 | 1 |
 | OK | Victoires par pilote et par saison = classement officiel | 3131 | 0 ecart(s) |
+| OK | Points des meilleurs resultats = classement officiel (1950-1990) | 2142 | 0 ecart(s) |
 | OK | Points course + sprint = classement officiel (1991+) | 930 | 0 ecart(s) |
 | OK | Un vainqueur par course | 1172 | 0 course(s) a plusieurs vainqueurs, 0 sans vainqueur (hors 3 victoires partagees officielles : France 1951, Fangio et Fagioli; Argentine 1956, Fangio et Musso; Grande-Bretagne 1957, Moss et Brooks) |
 | OK | Grands Prix presents dans la reference | 1172 | 1172 |
 | OK | Vainqueur de chaque Grand Prix | 1172 | 0 ecart(s) |
 | OK | Poleman de chaque Grand Prix | 1172 | 0 ecart(s) |
 | OK | Meilleur tour de chaque Grand Prix (2004+) | 459 | 0 ecart(s) |
+| OK | Valeurs corrigees d'apres f1db et Wikipedia (grille, tours, issue, raison, temps) | 797 | 0 ecart(s) |
+| OK | Une seule voiture par place de depart | 25623 | 0 ecart(s) |
