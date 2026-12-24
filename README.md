@@ -159,6 +159,10 @@ Une frise des années remet chaque ancien tracé à l'échelle, autour du circui
 
 ![Les records : cinq monoplaces en 3D vers la ligne d'arrivée, à leur vraie distance au classement des titres mondiaux, une frise des saisons au-dessus et six familles autour](docs/records-15.webp)
 
+Les records à portée comparent chaque pilote en activité au suivant du classement de tous les temps. Un bloc par victoire, pole ou départ qui lui manque.
+
+![Les records à portée : Norris à une victoire de Button, deux monoplaces en 3D presque côte à côte, et chaque pilote en activité derrière celui qu'il peut rejoindre](docs/records-a-portee-1.webp)
+
 ### En carte ou en tableau de bord
 
 Les quatre onglets existent aussi en page classique, à faire défiler, un graphique par ligne. Un bouton passe d'une présentation à l'autre sans changer de page.
@@ -173,7 +177,7 @@ Une carte par graphique, à la couleur du meneur : un grand chiffre, une phrase,
 |:-:|:-:|:-:|
 | ![Les années sur téléphone, en anglais](docs/telephone-en-13.webp) | ![Les pilotes sur téléphone, en espagnol](docs/telephone-es-12.webp) | ![Les plus longues séries sur téléphone, en portugais](docs/telephone-pt-13.webp) |
 
-<sub>Photos : [Max Verstappen](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg) et [Lewis Hamilton](https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852498120773%29_%28cropped%29.jpg), Wikimedia Commons, auteur et licence sur la page de chaque fichier.</sub>
+<sub>Photos : [Lando Norris](https://commons.wikimedia.org/wiki/File:2026-08-22_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2551_%28cropped%29.jpg), [Jenson Button](https://commons.wikimedia.org/wiki/File:Jenson_Button_2009.jpg), [Andrea Kimi Antonelli](https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010_%28cropped2%29.jpg), [Rubens Barrichello](https://commons.wikimedia.org/wiki/File:BARRICHELLO_Rubens-24x30-1999.jpg), [George Russell](https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3019_%28cropped%29.jpg), [Alberto Ascari](https://commons.wikimedia.org/wiki/File:Grote_Prijs_Nederlandse_autoraces_Zandvoort._Winnaar_Askari_en_Z._K._M._de_Prins,_Bestanddeelnr_905-2688_%28cropped%29.jpg), [Charles Leclerc](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3978_by_Stepro_%28cropped2%29.jpg), [Nico Rosberg](https://commons.wikimedia.org/wiki/File:Nico_Rosberg_2016_Malaysia_1.jpg), [Gerhard Berger](https://commons.wikimedia.org/wiki/File:Gerhard_Berger_1991USA_%28cropped%29.jpg), [Daniel Ricciardo](https://commons.wikimedia.org/wiki/File:Daniel_Ricciardo,_British_GP_2022_%2852382795735%29_%28cropped%29.jpg), [Ayrton Senna](https://commons.wikimedia.org/wiki/File:Senna_1992_Monaco_cropped_2.jpg), [Max Verstappen](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg) et [Lewis Hamilton](https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852498120773%29_%28cropped%29.jpg), Wikimedia Commons, auteur et licence sur la page de chaque fichier.</sub>
 
 ## La démarche
 
