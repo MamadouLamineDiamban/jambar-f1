@@ -41,9 +41,9 @@ Un décor propre à chacun des 26 circuits.
 
 ### Une saison en une minute
 
-Tout un championnat devient une course. Les monoplaces foncent vers le globe, et l'écart entre elles est l'écart en points. À chaque Grand Prix, le classement se réordonne sous les yeux : places gagnées ou perdues, points marqués, retard sur le premier. À droite défilent le vainqueur, le podium, la pole, le meilleur tour, les abandons et le fait marquant du jour. Les 77 saisons sont là, avec le barème et les résultats retenus à l'époque.
+Tout un championnat devient une course. Les six premiers foncent vers le globe, et l'écart entre les voitures est l'écart en points. Au-dessus de chacune roule son étiquette : rang, places gagnées ou perdues, points, retard sur le premier et résultat du jour. Un pilote qui entre parmi les six arrive par l'arrière, celui qui en sort se laisse dépasser. À droite défilent le vainqueur, le podium, la pole, le meilleur tour, les abandons et le fait marquant. Les 77 saisons sont là, avec le barème et les résultats retenus à l'époque.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/saison-minute-3-sombre.webp"><img alt="La saison 2021 en une minute, après Sochi : six monoplaces vues de dos roulent vers le globe, et le classement en direct place Hamilton 2 points devant Verstappen" src="docs/saison-minute-3.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/saison-minute-4-sombre.webp"><img alt="La saison 2021 en une minute, après Sochi : six monoplaces roulent vers le globe, chacune avec son étiquette, rang, photo, points et écart ; Hamilton 2 points devant Verstappen" src="docs/saison-minute-4.webp"></picture>
 
 ### Les pilotes, un par un
 
