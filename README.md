@@ -41,9 +41,9 @@ Un décor propre à chacun des 26 circuits.
 
 ### Une saison en une minute
 
-Tout un championnat devient une course. Les six premiers foncent vers le globe, et l'écart entre les voitures est l'écart en points. Au-dessus de chacune roule son étiquette : rang, places gagnées ou perdues, points, retard sur le premier et résultat du jour. Un pilote qui entre parmi les six arrive par l'arrière, celui qui en sort se laisse dépasser. À droite défilent le vainqueur, le podium, la pole, le meilleur tour, les abandons et le fait marquant. Les 77 saisons sont là, avec le barème et les résultats retenus à l'époque.
+Tout un championnat devient une course. Les six premiers foncent vers le globe, et l'écart entre les voitures est l'écart en points. Au-dessus de chacune roule une petite étiquette : rang, points et retard sur le premier. Un pilote qui entre parmi les six arrive par l'arrière, celui qui en sort se laisse dépasser. À droite défilent le vainqueur, le podium, la pole, le meilleur tour, les abandons et le fait marquant. Les 77 saisons sont là, avec le barème et les résultats retenus à l'époque.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/saison-minute-4-sombre.webp"><img alt="La saison 2021 en une minute, après Sochi : six monoplaces roulent vers le globe, chacune avec son étiquette, rang, photo, points et écart ; Hamilton 2 points devant Verstappen" src="docs/saison-minute-4.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/saison-minute-5-sombre.webp"><img alt="La saison 2021 en une minute, après Sochi : six monoplaces roulent vers le globe, chacune avec son étiquette, rang, photo, points et écart ; Hamilton 2 points devant Verstappen" src="docs/saison-minute-5.webp"></picture>
 
 ### Les pilotes, un par un
 
@@ -57,9 +57,9 @@ Une carrière sur le globe : un bloc par victoire, posé sur sa ville.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/carriere-globe-3-sombre.webp"><img alt="La carrière d'Ayrton Senna sur le globe : un bloc par victoire, posé sur sa ville, et une frise des 41 victoires" src="docs/carriere-globe-3.webp"></picture>
 
-De coéquipier en coéquipier, une route relie deux pilotes qui n'ont jamais couru ensemble.
+De coéquipier en coéquipier, deux pilotes qui n'ont jamais couru ensemble finissent reliés : entre deux portraits, l'écurie partagée et l'année.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/coequipiers-2-sombre.webp"><img alt="De Senna à Verstappen par quatre coéquipiers : une route aux couleurs des écuries, un portrait à chaque étape" src="docs/coequipiers-2.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/coequipiers-3-sombre.webp"><img alt="De Senna à Verstappen par quatre coéquipiers : six portraits alignés, et entre deux pilotes l'écurie qu'ils ont partagée, Williams en 1994 et en 1996, BAR en 2003, McLaren en 2013, Red Bull de 2021 à 2024" src="docs/coequipiers-3.webp"></picture>
 
 ### Une affiche pour chaque page
 
@@ -107,7 +107,7 @@ Une frise des années remet chaque ancien tracé à l'échelle, autour du circui
 
 Le meilleur pilote de tous les temps, selon ses propres critères : huit mesures à cocher, un classement refait aussitôt.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/meilleur-2-sombre.webp"><img alt="Le meilleur, selon toi : sept piles de blocs, un bloc par critère, Hamilton devant Fangio et Schumacher" src="docs/meilleur-2.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/meilleur-3-sombre.webp"><img alt="Le meilleur, selon toi : une pile de blocs par pilote, un bloc par critère, Hamilton devant Fangio et Schumacher" src="docs/meilleur-3.webp"></picture>
 
 Les records à portée comparent chaque pilote en activité au suivant du classement de tous les temps.
 
@@ -117,11 +117,11 @@ Les records à portée comparent chaque pilote en activité au suivant du classe
 
 Et si un autre pilote avait gagné ? On choisit une course, puis son vainqueur, et le championnat se recalcule avec le règlement de l'époque. En 2016, une seule panne a coûté le titre à Hamilton.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/et-si-2-sombre.webp"><img alt="Et si Hamilton avait gagné à Sepang en 2016 ? La course rangée derrière la ligne, et le championnat recalculé : Hamilton champion à la place de Rosberg" src="docs/et-si-2.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/et-si-3-sombre.webp"><img alt="Et si Hamilton avait gagné à Sepang en 2016 ? La course rangée derrière la ligne, et le championnat recalculé : Hamilton champion à la place de Rosberg" src="docs/et-si-3.webp"></picture>
 
 Les points d'aujourd'hui s'appliquent à toutes les saisons d'avant 2010. Sept titres changent de mains, dont celui de 1988, qui passe de Senna à Prost.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/points-1988-3-sombre.webp"><img alt="La saison 1988 avec les points d'aujourd'hui : Prost champion à la place de Senna" src="docs/points-1988-3.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/points-1988-4-sombre.webp"><img alt="La saison 1988 avec les points d'aujourd'hui : Prost champion à la place de Senna" src="docs/points-1988-4.webp"></picture>
 
 ### Un copilote qui répond avec des chiffres
 
