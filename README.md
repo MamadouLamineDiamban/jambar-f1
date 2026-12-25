@@ -39,6 +39,12 @@ Un décor propre à chacun des 26 circuits.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/circuit-spa-7-sombre.webp"><img alt="Spa-Francorchamps en relief, coloré selon la vitesse, avec le nom des virages" src="docs/circuit-spa-7.webp"></picture>
 
+### Une saison en une minute
+
+Tout un championnat devient une course. Les monoplaces roulent vers le spectateur, et l'écart entre elles est l'écart en points au classement. Chaque Grand Prix passe sous les roues, peint sur le bitume, pendant que le globe tourne d'une ville à l'autre. Les 77 saisons sont là, avec le barème et les résultats retenus à l'époque, et la ligne d'arrivée tombe à la course du titre.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/saison-minute-2-sombre.webp"><img alt="La saison 2021 en une minute, après Sochi : six monoplaces sur la piste, chacune à ses points du leader, Hamilton 2 points devant Verstappen, le globe à l'horizon" src="docs/saison-minute-2.webp"></picture>
+
 ### Les pilotes, un par un
 
 Chaque fiche suit le même plan. Le portrait du pilote apparaît derrière la voiture, à la couleur de son écurie, et une barre par Grand Prix l'entoure. Six blocs s'ouvrent sur place, chacun avec son dessin.
@@ -60,12 +66,6 @@ De coéquipier en coéquipier, une route relie deux pilotes qui n'ont jamais cou
 Le bouton de partage dessine une affiche de la page ouverte : pilote, écurie, circuit, saison, Grand Prix ou duel. La monoplace, rendue dans Blender, prend la couleur de l'écurie, et l'image se compose dans le navigateur en une demi-seconde.
 
 <img alt="Trois affiches à partager : Ayrton Senna, Spa et Abu Dhabi 2021, une monoplace à la couleur de l'écurie, le logo JAMBAR F1 peint sur la piste sous les roues" src="docs/affiches-1.webp">
-
-### Une saison en une minute
-
-Les courses s'enchaînent sur le globe pendant que chaque pilote avance de ses points vers l'arrivée. Les 77 saisons, avec le barème et les résultats retenus à l'époque, et la course où le titre s'est joué.
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/saison-minute-1-sombre.webp"><img alt="La saison 2021 en une minute : les courses sur le globe, et la route des points jusqu'à l'arrivée, Verstappen 8 points devant Hamilton" src="docs/saison-minute-1.webp"></picture>
 
 ### Le monde des Grands Prix
 
