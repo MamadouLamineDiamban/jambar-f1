@@ -133,7 +133,7 @@ Chaque fiche suit le même plan. Le portrait du pilote apparaît derrière la vo
 
 Le duel met deux pilotes face à face, sur toute leur carrière puis sur leurs seules courses communes.
 
-![Duel entre Senna et Prost](docs/duel-17.webp)
+![Duel entre Senna et Prost](docs/duel-18.webp)
 
 De coéquipier en coéquipier, une route relie deux pilotes qui n'ont jamais couru ensemble.
 
