@@ -129,7 +129,7 @@ Chaque fiche suit le même plan. Le portrait du pilote apparaît derrière la vo
 
 ![Fiche d'Ayrton Senna : portrait derrière la monoplace, et six blocs autour](docs/fiche-senna-17.webp)
 
-![La carrière d'Ayrton Senna sur le globe : un bloc par victoire, posé sur sa ville, et une frise des 41 victoires](docs/carriere-globe-1.webp)
+![La carrière d'Ayrton Senna sur le globe : un bloc par victoire, posé sur sa ville, et une frise des 41 victoires](docs/carriere-globe-2.webp)
 
 Le duel met deux pilotes face à face, sur toute leur carrière puis sur leurs seules courses communes.
 
