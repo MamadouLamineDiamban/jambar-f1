@@ -8,7 +8,7 @@
 
 [English](https://jambar-f1.pages.dev/?lang=en), [العربية](https://jambar-f1.pages.dev/?lang=ar), [Español](https://jambar-f1.pages.dev/?lang=es), [Français](https://jambar-f1.pages.dev/?lang=fr), [Português](https://jambar-f1.pages.dev/?lang=pt)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/fiche-senna-18-sombre.webp"><img alt="Fiche d'Ayrton Senna : portrait derrière la monoplace, une barre par Grand Prix autour d'elle, et six blocs" src="docs/fiche-senna-18.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/fiche-senna-18-sombre.webp"><img alt="Fiche d'Ayrton Senna : portrait derrière la monoplace, une barre par Grand Prix autour d'elle, et six blocs" src="docs/fiche-senna-18.webp"></picture>
 
 | 1 172 | 26 007 | 793 | 275 | 26 | 5 |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -31,13 +31,13 @@
 
 Un tour réel, mesuré sur la voiture : virage à venir, vitesse, rapport, frein et DRS.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/suivi-voiture-10-sombre.webp"><img alt="Le Raidillon de l'Eau Rouge vu derrière la voiture, avec le relevé du tour" src="docs/suivi-voiture-10.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/suivi-voiture-10-sombre.webp"><img alt="Le Raidillon de l'Eau Rouge vu derrière la voiture, avec le relevé du tour" src="docs/suivi-voiture-10.webp"></picture>
 
 Un décor propre à chacun des 26 circuits.
 
 <img alt="La voiture suivie à Monza, Suzuka, Spa-Francorchamps et Spielberg" src="docs/suivi-voiture-4.webp">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/circuit-spa-7-sombre.webp"><img alt="Spa-Francorchamps en relief, coloré selon la vitesse, avec le nom des virages" src="docs/circuit-spa-7.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/circuit-spa-7-sombre.webp"><img alt="Spa-Francorchamps en relief, coloré selon la vitesse, avec le nom des virages" src="docs/circuit-spa-7.webp"></picture>
 
 ### Les pilotes, un par un
 
@@ -45,71 +45,71 @@ Chaque fiche suit le même plan. Le portrait du pilote apparaît derrière la vo
 
 Le duel met deux pilotes face à face, sur toute leur carrière puis sur leurs seules courses communes.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/duel-18-sombre.webp"><img alt="Duel entre Senna et Prost" src="docs/duel-18.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/duel-18-sombre.webp"><img alt="Duel entre Senna et Prost" src="docs/duel-18.webp"></picture>
 
 Une carrière sur le globe : un bloc par victoire, posé sur sa ville.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/carriere-globe-3-sombre.webp"><img alt="La carrière d'Ayrton Senna sur le globe : un bloc par victoire, posé sur sa ville, et une frise des 41 victoires" src="docs/carriere-globe-3.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/carriere-globe-3-sombre.webp"><img alt="La carrière d'Ayrton Senna sur le globe : un bloc par victoire, posé sur sa ville, et une frise des 41 victoires" src="docs/carriere-globe-3.webp"></picture>
 
 De coéquipier en coéquipier, une route relie deux pilotes qui n'ont jamais couru ensemble.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/coequipiers-2-sombre.webp"><img alt="De Senna à Verstappen par quatre coéquipiers : une route aux couleurs des écuries, un portrait à chaque étape" src="docs/coequipiers-2.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/coequipiers-2-sombre.webp"><img alt="De Senna à Verstappen par quatre coéquipiers : une route aux couleurs des écuries, un portrait à chaque étape" src="docs/coequipiers-2.webp"></picture>
 
 ### Le monde des Grands Prix
 
 78 circuits, dans 34 pays. On zoome du monde entier jusqu'au tracé, et chaque mesure change la carte.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/globe-7-sombre.webp"><img alt="Le globe des circuits : Monza en tête, avec 76 victoires" src="docs/globe-7.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/globe-7-sombre.webp"><img alt="Le globe des circuits : Monza en tête, avec 76 victoires" src="docs/globe-7.webp"></picture>
 
 ### Revivre un Grand Prix
 
 Les 1 172 Grands Prix depuis 1950, un par un. À partir de 1996, la course est rejouée tour par tour : les voitures sur le circuit, l'écart entre les deux premiers, qui a mené, les passages au stand, les places gagnées. Avant, la grille, l'arrivée, et le tour et la raison de chaque abandon.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/grand-prix-5-sombre.webp"><img alt="Abu Dhabi 2021 rejoué : les voitures sur le circuit au 32e tour, la frise des tours en tête et six blocs autour" src="docs/grand-prix-5.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/grand-prix-5-sombre.webp"><img alt="Abu Dhabi 2021 rejoué : les voitures sur le circuit au 32e tour, la frise des tours en tête et six blocs autour" src="docs/grand-prix-5.webp"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/places-2-sombre.webp"><img alt="Les places de chaque pilote, du départ à l'arrivée : un bloc à cinq moments de la course, reliés par des rubans aux couleurs des écuries" src="docs/places-2.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/places-2-sombre.webp"><img alt="Les places de chaque pilote, du départ à l'arrivée : un bloc à cinq moments de la course, reliés par des rubans aux couleurs des écuries" src="docs/places-2.webp"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/grand-prix-1988-5-sombre.webp"><img alt="Suzuka 1988 : la grille, les 26 voitures au départ, les places gagnées et les abandons, tour après tour" src="docs/grand-prix-1988-5.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/grand-prix-1988-5-sombre.webp"><img alt="Suzuka 1988 : la grille, les 26 voitures au départ, les places gagnées et les abandons, tour après tour" src="docs/grand-prix-1988-5.webp"></picture>
 
 Chaque jour, une course mystère : un Grand Prix rejoué sans noms ni année, six essais, et chaque indice s'ouvre contre un essai.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/course-mystere-3-sombre.webp"><img alt="La course mystère : Suzuka rejoué sans noms, trois indices ouverts, trois autres à ouvrir contre un essai" src="docs/course-mystere-3.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/course-mystere-3-sombre.webp"><img alt="La course mystère : Suzuka rejoué sans noms, trois indices ouverts, trois autres à ouvrir contre un essai" src="docs/course-mystere-3.webp"></picture>
 
 ### Les circuits à travers les époques
 
 Trois meilleurs tours de qualifications partent ensemble, sur 13 circuits.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/trois-epoques-1-sombre.webp"><img alt="Interlagos, trois époques : Senna 1994, Schumacher 2006 et Hamilton 2018 sur le même tour, et l'écart entre eux sur la piste" src="docs/trois-epoques-1.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/trois-epoques-1-sombre.webp"><img alt="Interlagos, trois époques : Senna 1994, Schumacher 2006 et Hamilton 2018 sur le même tour, et l'écart entre eux sur la piste" src="docs/trois-epoques-1.webp"></picture>
 
 Une frise des années remet chaque ancien tracé à l'échelle, autour du circuit d'aujourd'hui.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/traces-2-sombre.webp"><img alt="Le Nürburgring à travers les années : la grande boucle de 1951, 22,8 km, et le circuit de 2020 à la même échelle" src="docs/traces-2.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/traces-2-sombre.webp"><img alt="Le Nürburgring à travers les années : la grande boucle de 1951, 22,8 km, et le circuit de 2020 à la même échelle" src="docs/traces-2.webp"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/fiche-spa-15-sombre.webp"><img alt="Fiche de Spa-Francorchamps : tracé en relief, vainqueurs, écuries, vitesse sur le tour" src="docs/fiche-spa-15.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/fiche-spa-15-sombre.webp"><img alt="Fiche de Spa-Francorchamps : tracé en relief, vainqueurs, écuries, vitesse sur le tour" src="docs/fiche-spa-15.webp"></picture>
 
 ### Les records
 
 83 classements rangés en six familles : carrière, séries, âges, saison, malchance, équipes. Chaque record prend la forme qui lui va : une course de monoplaces, des chaînes, une échelle des âges, des anneaux.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/records-18-sombre.webp"><img alt="Les records : cinq monoplaces en 3D vers la ligne d'arrivée, à leur vraie distance au classement des titres mondiaux, une frise des saisons au-dessus et six cartes autour : carrière, séries, meilleur au choix, saisons, records à portée, équipes" src="docs/records-18.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/records-18-sombre.webp"><img alt="Les records : cinq monoplaces en 3D vers la ligne d'arrivée, à leur vraie distance au classement des titres mondiaux, une frise des saisons au-dessus et six cartes autour : carrière, séries, meilleur au choix, saisons, records à portée, équipes" src="docs/records-18.webp"></picture>
 
 Le meilleur pilote de tous les temps, selon ses propres critères : huit mesures à cocher, un classement refait aussitôt.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/meilleur-2-sombre.webp"><img alt="Le meilleur, selon toi : sept piles de blocs, un bloc par critère, Hamilton devant Fangio et Schumacher" src="docs/meilleur-2.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/meilleur-2-sombre.webp"><img alt="Le meilleur, selon toi : sept piles de blocs, un bloc par critère, Hamilton devant Fangio et Schumacher" src="docs/meilleur-2.webp"></picture>
 
 Les records à portée comparent chaque pilote en activité au suivant du classement de tous les temps.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/records-a-portee-2-sombre.webp"><img alt="Les records à portée : Norris à une victoire de Button, deux monoplaces en 3D presque côte à côte, et chaque pilote en activité derrière celui qu'il peut rejoindre" src="docs/records-a-portee-2.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/records-a-portee-2-sombre.webp"><img alt="Les records à portée : Norris à une victoire de Button, deux monoplaces en 3D presque côte à côte, et chaque pilote en activité derrière celui qu'il peut rejoindre" src="docs/records-a-portee-2.webp"></picture>
 
 ### Refaire l'histoire
 
 Et si un autre pilote avait gagné ? On choisit une course, puis son vainqueur, et le championnat se recalcule avec le règlement de l'époque. En 2016, une seule panne a coûté le titre à Hamilton.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/et-si-2-sombre.webp"><img alt="Et si Hamilton avait gagné à Sepang en 2016 ? La course rangée derrière la ligne, et le championnat recalculé : Hamilton champion à la place de Rosberg" src="docs/et-si-2.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/et-si-2-sombre.webp"><img alt="Et si Hamilton avait gagné à Sepang en 2016 ? La course rangée derrière la ligne, et le championnat recalculé : Hamilton champion à la place de Rosberg" src="docs/et-si-2.webp"></picture>
 
 Les points d'aujourd'hui s'appliquent à toutes les saisons d'avant 2010. Sept titres changent de mains, dont celui de 1988, qui passe de Senna à Prost.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/points-1988-2-sombre.webp"><img alt="La saison 1988 avec les points d'aujourd'hui : Prost champion à la place de Senna" src="docs/points-1988-2.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/points-1988-2-sombre.webp"><img alt="La saison 1988 avec les points d'aujourd'hui : Prost champion à la place de Senna" src="docs/points-1988-2.webp"></picture>
 
 ### Un copilote qui répond avec des chiffres
 
@@ -137,15 +137,15 @@ Chaque texte et chaque réponse du copilote sont traduits, avec les nombres et l
 
 Six graphiques autour du globe. Chacun s'ouvre en grand, et une sélection se répercute sur tous les autres.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/vue-ensemble-16-sombre.webp"><img alt="Vue d'ensemble : six graphiques autour du globe, chacun s'ouvre en grand, et la sélection se répercute partout" src="docs/vue-ensemble-16.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/vue-ensemble-16-sombre.webp"><img alt="Vue d'ensemble : six graphiques autour du globe, chacun s'ouvre en grand, et la sélection se répercute partout" src="docs/vue-ensemble-16.webp"></picture>
 
 **Les années.** Plus un bloc est haut, plus il y a de victoires. Un ruban suit un pilote d'une année à la suivante, et une coupe désigne le champion du monde.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/annees-8-sombre.webp"><img alt="Les cinq premiers de chaque année, reliés par des rubans" src="docs/annees-8.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/annees-8-sombre.webp"><img alt="Les cinq premiers de chaque année, reliés par des rubans" src="docs/annees-8.webp"></picture>
 
 **Les séries.** Les plus longues suites de victoires, circuit après circuit, et la course qui les a arrêtées.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/series-8-sombre.webp"><img alt="Les plus longues séries de victoires, avec le drapeau et le nom de chaque circuit" src="docs/series-8.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/series-8-sombre.webp"><img alt="Les plus longues séries de victoires, avec le drapeau et le nom de chaque circuit" src="docs/series-8.webp"></picture>
 
 <details>
 <summary><b>Six autres graphiques</b></summary>
@@ -154,27 +154,27 @@ Six graphiques autour du globe. Chacun s'ouvre en grand, et une sélection se r�
 
 **Le détail.** Un clic sur un bloc ouvre l'année du pilote, course par course : ici, les 19 victoires de Max Verstappen en 2023.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/detail-7-sombre.webp"><img alt="L'année 2023 de Max Verstappen, course par course, ouverte sur le graphique" src="docs/detail-7.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/detail-7-sombre.webp"><img alt="L'année 2023 de Max Verstappen, course par course, ouverte sur le graphique" src="docs/detail-7.webp"></picture>
 
 **Les pilotes.** Leur carrière saison par saison, avec les titres et la part des départs gagnés. Les 793 pilotes sont accessibles.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/carrieres-7-sombre.webp"><img alt="Les carrières des cinq pilotes les plus victorieux" src="docs/carrieres-7.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/carrieres-7-sombre.webp"><img alt="Les carrières des cinq pilotes les plus victorieux" src="docs/carrieres-7.webp"></picture>
 
 **Côte à côte.** Sept mesures en face l'une de l'autre, et un ruban qui suit le même pilote de l'une à l'autre.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/cote-a-cote-6-sombre.webp"><img alt="Les meilleurs pilotes comparés sur sept mesures, reliés par des rubans" src="docs/cote-a-cote-6.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/cote-a-cote-6-sombre.webp"><img alt="Les meilleurs pilotes comparés sur sept mesures, reliés par des rubans" src="docs/cote-a-cote-6.webp"></picture>
 
 **Les champions.** Les 77 titres mondiaux, à la couleur de l'écurie de l'année.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/champions-6-sombre.webp"><img alt="Tous les champions du monde depuis 1950 et leurs années de titre" src="docs/champions-6.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/champions-6-sombre.webp"><img alt="Tous les champions du monde depuis 1950 et leurs années de titre" src="docs/champions-6.webp"></picture>
 
 **Les départs.** D'où partent les victoires, et à quelles écuries elles profitent.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/departs-7-sombre.webp"><img alt="Des places de départ aux écuries victorieuses" src="docs/departs-7.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/departs-7-sombre.webp"><img alt="Des places de départ aux écuries victorieuses" src="docs/departs-7.webp"></picture>
 
 **Tous les chiffres.** Le recordman de chaque mesure.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/chiffres-6-sombre.webp"><img alt="Le détenteur du record pour chaque mesure" src="docs/chiffres-6.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/chiffres-6-sombre.webp"><img alt="Le détenteur du record pour chaque mesure" src="docs/chiffres-6.webp"></picture>
 
 </details>
 
@@ -182,13 +182,13 @@ Six graphiques autour du globe. Chacun s'ouvre en grand, et une sélection se r�
 
 Pilotes, écuries, duels, circuits et saisons, chacun avec sa liste complète et sa recherche.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/fiches-18-sombre.webp"><img alt="Les fiches : une monoplace en 3D sur un circuit au centre, pilotes, écuries, duel, circuits, saisons et Grands Prix autour" src="docs/fiches-18.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/fiches-18-sombre.webp"><img alt="Les fiches : une monoplace en 3D sur un circuit au centre, pilotes, écuries, duel, circuits, saisons et Grands Prix autour" src="docs/fiches-18.webp"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/fiches-circuits-12-sombre.webp"><img alt="La liste des circuits, avec le tracé choisi à côté" src="docs/fiches-circuits-12.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/fiches-circuits-12-sombre.webp"><img alt="La liste des circuits, avec le tracé choisi à côté" src="docs/fiches-circuits-12.webp"></picture>
 
 Les quatre onglets existent aussi en page classique, à faire défiler, un graphique par ligne.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/tableau-de-bord-4-sombre.webp"><img alt="Monza en tableau de bord : tous les vainqueurs du circuit, de 1950 à 2026" src="docs/tableau-de-bord-4.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/tableau-de-bord-4-sombre.webp"><img alt="Monza en tableau de bord : tous les vainqueurs du circuit, de 1950 à 2026" src="docs/tableau-de-bord-4.webp"></picture>
 
 Sur téléphone, une carte par graphique, à la couleur du meneur : un grand chiffre, une phrase, un dessin.
 
