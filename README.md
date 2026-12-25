@@ -95,15 +95,15 @@ Français, anglais, espagnol, portugais et arabe, où toute la page se lit de dr
 
 Les 1 172 Grands Prix depuis 1950, un par un. À partir de 1996, la course est rejouée tour par tour : les voitures sur le circuit, l'écart entre les deux premiers, qui a mené, les passages au stand, les places gagnées. Avant, la grille, l'arrivée, et le tour et la raison de chaque abandon. Le nom de la course ouvre toutes les autres, année par année. Entre deux passages sur la ligne, la place des voitures est estimée à partir des temps au tour.
 
-![Abu Dhabi 2021 rejoué : les voitures sur le circuit au 32e tour, la frise des tours en tête et six blocs autour](docs/grand-prix-3.webp)
+![Abu Dhabi 2021 rejoué : les voitures sur le circuit au 32e tour, la frise des tours en tête et six blocs autour](docs/grand-prix-4.webp)
 
 ![Les places de chaque pilote, du départ à l'arrivée : un bloc à cinq moments de la course, reliés par des rubans aux couleurs des écuries](docs/places-1.webp)
 
-![Suzuka 1988 : la grille, les 26 voitures au départ, les places gagnées et les abandons, tour après tour](docs/grand-prix-1988-3.webp)
+![Suzuka 1988 : la grille, les 26 voitures au départ, les places gagnées et les abandons, tour après tour](docs/grand-prix-1988-4.webp)
 
-Chaque jour, une course mystère : un Grand Prix rejoué sans noms ni année, six essais, un indice de plus à chaque erreur.
+Chaque jour, une course mystère : un Grand Prix rejoué sans noms ni année, six essais, et chaque indice s'ouvre contre un essai.
 
-![La course mystère : Suzuka rejoué sans noms, trois indices ouverts, deux essais](docs/course-mystere-1.webp)
+![La course mystère : Suzuka rejoué sans noms, trois indices ouverts, trois autres à ouvrir contre un essai](docs/course-mystere-2.webp)
 
 ### Un tour de circuit en 3D
 
@@ -163,7 +163,7 @@ Une frise des années remet chaque ancien tracé à l'échelle, autour du circui
 
 83 classements rangés en six familles : carrière, séries, âges, saison, malchance, équipes. Chaque record prend la forme qui lui va : une course de monoplaces, des chaînes, une échelle des âges, des anneaux. Des flèches passent de l'un à l'autre.
 
-![Les records : cinq monoplaces en 3D vers la ligne d'arrivée, à leur vraie distance au classement des titres mondiaux, une frise des saisons au-dessus et six familles autour](docs/records-16.webp)
+![Les records : cinq monoplaces en 3D vers la ligne d'arrivée, à leur vraie distance au classement des titres mondiaux, une frise des saisons au-dessus et six cartes autour : carrière, séries, meilleur au choix, saisons, records à portée, équipes](docs/records-17.webp)
 
 Les records à portée comparent chaque pilote en activité au suivant du classement de tous les temps. Un bloc par victoire, pole ou départ qui lui manque.
 
