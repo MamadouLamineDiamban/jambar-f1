@@ -13,7 +13,7 @@
 
 [English](https://jambar-f1.pages.dev/?lang=en), [العربية](https://jambar-f1.pages.dev/?lang=ar), [Español](https://jambar-f1.pages.dev/?lang=es), [Français](https://jambar-f1.pages.dev/?lang=fr), [Português](https://jambar-f1.pages.dev/?lang=pt)
 
-![Vue d'ensemble : six graphiques autour du globe, chacun s'ouvre en grand, et la sélection se répercute partout](docs/vue-ensemble-15.webp)
+![Vue d'ensemble : six graphiques autour du globe, chacun s'ouvre en grand, et la sélection se répercute partout](docs/vue-ensemble-16.webp)
 
 | 1 172 | 26 007 | 793 | 275 | 26 | 5 |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -95,89 +95,93 @@ Français, anglais, espagnol, portugais et arabe, où toute la page se lit de dr
 
 Les 1 172 Grands Prix depuis 1950, un par un. À partir de 1996, la course est rejouée tour par tour : les voitures sur le circuit, l'écart entre les deux premiers, qui a mené, les passages au stand, les places gagnées. Avant, la grille, l'arrivée, et le tour et la raison de chaque abandon. Le nom de la course ouvre toutes les autres, année par année. Entre deux passages sur la ligne, la place des voitures est estimée à partir des temps au tour.
 
-![Abu Dhabi 2021 rejoué : les voitures sur le circuit au 32e tour, la frise des tours en tête et six blocs autour](docs/grand-prix-4.webp)
+![Abu Dhabi 2021 rejoué : les voitures sur le circuit au 32e tour, la frise des tours en tête et six blocs autour](docs/grand-prix-5.webp)
 
-![Les places de chaque pilote, du départ à l'arrivée : un bloc à cinq moments de la course, reliés par des rubans aux couleurs des écuries](docs/places-1.webp)
+![Les places de chaque pilote, du départ à l'arrivée : un bloc à cinq moments de la course, reliés par des rubans aux couleurs des écuries](docs/places-2.webp)
 
-![Suzuka 1988 : la grille, les 26 voitures au départ, les places gagnées et les abandons, tour après tour](docs/grand-prix-1988-4.webp)
+![Suzuka 1988 : la grille, les 26 voitures au départ, les places gagnées et les abandons, tour après tour](docs/grand-prix-1988-5.webp)
 
 Chaque jour, une course mystère : un Grand Prix rejoué sans noms ni année, six essais, et chaque indice s'ouvre contre un essai.
 
-![La course mystère : Suzuka rejoué sans noms, trois indices ouverts, trois autres à ouvrir contre un essai](docs/course-mystere-2.webp)
+![La course mystère : Suzuka rejoué sans noms, trois indices ouverts, trois autres à ouvrir contre un essai](docs/course-mystere-3.webp)
 
 ### Un tour de circuit en 3D
 
 Un tour réel, mesuré sur la voiture : vitesse, freinages, rapports et relief.
 
-![Spa-Francorchamps en relief, coloré selon la vitesse, avec le nom des virages](docs/circuit-spa-6.webp)
+![Spa-Francorchamps en relief, coloré selon la vitesse, avec le nom des virages](docs/circuit-spa-7.webp)
 
 Le même tour, vu derrière la voiture : virage à venir, vitesse, rapport, frein et DRS.
 
-![Le Raidillon de l'Eau Rouge vu derrière la voiture, avec le relevé du tour](docs/suivi-voiture-9.webp)
+![Le Raidillon de l'Eau Rouge vu derrière la voiture, avec le relevé du tour](docs/suivi-voiture-10.webp)
 
 Un décor propre à chacun des 26 circuits.
 
-![La voiture suivie à Monza, Suzuka, Spa-Francorchamps et Spielberg](docs/suivi-voiture-3.webp)
+![La voiture suivie à Monza, Suzuka, Spa-Francorchamps et Spielberg](docs/suivi-voiture-4.webp)
 
 ### Les fiches : pilotes, écuries, circuits, saisons et duels
 
 Au centre, une monoplace en 3D fait le tour d'un circuit. Autour, six familles : pilotes, écuries, duel, circuits, saisons et Grands Prix, chacune avec sa liste complète et sa recherche.
 
-![Les fiches : une monoplace en 3D sur un circuit au centre, pilotes, écuries, duel, circuits, saisons et Grands Prix autour](docs/fiches-17.webp)
+![Les fiches : une monoplace en 3D sur un circuit au centre, pilotes, écuries, duel, circuits, saisons et Grands Prix autour](docs/fiches-18.webp)
 
 Chaque fiche suit le même plan. Le portrait du pilote apparaît derrière la voiture, à la couleur de son écurie, et six blocs s'ouvrent sur place. Chacun a son dessin : un pneu par victoire, un ruban pour le rang au championnat, les monoplaces de l'époque pour les écuries, un point par course face aux coéquipiers.
 
-![Fiche d'Ayrton Senna : portrait derrière la monoplace, et six blocs autour](docs/fiche-senna-17.webp)
+![Fiche d'Ayrton Senna : portrait derrière la monoplace, une barre par Grand Prix autour d'elle, et six blocs](docs/fiche-senna-18.webp)
 
-![La carrière d'Ayrton Senna sur le globe : un bloc par victoire, posé sur sa ville, et une frise des 41 victoires](docs/carriere-globe-2.webp)
+![La carrière d'Ayrton Senna sur le globe : un bloc par victoire, posé sur sa ville, et une frise des 41 victoires](docs/carriere-globe-3.webp)
 
 Le duel met deux pilotes face à face, sur toute leur carrière puis sur leurs seules courses communes.
 
-![Duel entre Senna et Prost](docs/duel-16.webp)
+![Duel entre Senna et Prost](docs/duel-17.webp)
 
 De coéquipier en coéquipier, une route relie deux pilotes qui n'ont jamais couru ensemble.
 
-![De Senna à Verstappen par quatre coéquipiers : une route aux couleurs des écuries, un portrait à chaque étape](docs/coequipiers-1.webp)
+![De Senna à Verstappen par quatre coéquipiers : une route aux couleurs des écuries, un portrait à chaque étape](docs/coequipiers-2.webp)
 
 Les points d'aujourd'hui s'appliquent à toutes les saisons d'avant 2010. Sept titres changent de mains, dont celui de 1988, qui passe de Senna à Prost.
 
-![La saison 1988 avec les points d'aujourd'hui : Prost champion à la place de Senna](docs/points-1988-1.webp)
+![La saison 1988 avec les points d'aujourd'hui : Prost champion à la place de Senna](docs/points-1988-2.webp)
 
 Et si un autre pilote avait gagné ? On choisit une course, puis son vainqueur, et le championnat se recalcule avec le règlement de l'époque. En 2016, une seule panne a coûté le titre à Hamilton.
 
-![Et si Hamilton avait gagné à Sepang en 2016 ? La course rangée derrière la ligne, et le championnat recalculé : Hamilton champion à la place de Rosberg](docs/et-si-1.webp)
+![Et si Hamilton avait gagné à Sepang en 2016 ? La course rangée derrière la ligne, et le championnat recalculé : Hamilton champion à la place de Rosberg](docs/et-si-2.webp)
 
 Un circuit remplace la voiture par son tracé, en relief quand les altitudes sont mesurées. Un bouton mène au tour complet. Ses vainqueurs forment un drapeau, une case par édition, et la grille de départ montre d'où l'on gagne.
 
-![Fiche de Spa-Francorchamps : tracé en relief, vainqueurs, écuries, vitesse sur le tour](docs/fiche-spa-14.webp)
+![Fiche de Spa-Francorchamps : tracé en relief, vainqueurs, écuries, vitesse sur le tour](docs/fiche-spa-15.webp)
 
 Une frise des années remet chaque ancien tracé à l'échelle, autour du circuit d'aujourd'hui.
 
-![Le Nürburgring à travers les années : la grande boucle de 1951, 22,8 km, et le circuit de 2020 à la même échelle](docs/traces-1.webp)
+![Le Nürburgring à travers les années : la grande boucle de 1951, 22,8 km, et le circuit de 2020 à la même échelle](docs/traces-2.webp)
 
-![La liste des circuits, avec le tracé choisi à côté](docs/fiches-circuits-11.webp)
+Trois époques sur le même tour : trois meilleurs tours de qualifications partent ensemble, sur 13 circuits.
 
-<sub>Photos : [Gerhard Berger](https://commons.wikimedia.org/wiki/File:Gerhard_Berger_1991USA_%28cropped%29.jpg), [Andrea Kimi Antonelli](https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010_%28cropped2%29.jpg), [Max Verstappen](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg), [George Russell](https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3019_%28cropped%29.jpg), [Lando Norris](https://commons.wikimedia.org/wiki/File:2026-08-22_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2551_%28cropped%29.jpg), [Ayrton Senna](https://commons.wikimedia.org/wiki/File:Senna_1992_Monaco_cropped_2.jpg), [Alain Prost](https://commons.wikimedia.org/wiki/File:Alain_Prost_in_1985_%28cropped%29.jpg), [Michael Schumacher](https://commons.wikimedia.org/wiki/File:GP_Imola2005_Podium_%28Michael_Schumacher%29.jpg), [Lewis Hamilton](https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852498120773%29_%28cropped%29.jpg), [Nico Rosberg](https://commons.wikimedia.org/wiki/File:Nico_Rosberg_2016_Malaysia_1.jpg), [Daniel Ricciardo](https://commons.wikimedia.org/wiki/File:Daniel_Ricciardo,_British_GP_2022_%2852382795735%29_%28cropped%29.jpg), [Sebastian Vettel](https://commons.wikimedia.org/wiki/File:Sebastian_Vettel_2015_Malaysia_podium_1.jpg), [Carlos Sainz](https://commons.wikimedia.org/wiki/File:2019_Formula_One_tests_Barcelona,_Sainz_%2847251966861%29.jpg), [Damon Hill](https://commons.wikimedia.org/wiki/File:Damon_Hill_in_the_paddock_before_the_1993_British_Grand_Prix_%2832873541593%29_%28cropped%29.jpg), [Jacques Villeneuve](https://commons.wikimedia.org/wiki/File:Jacques_Villeneuve_at_Mont-Tremblant_2010_01.jpg), [Jenson Button](https://commons.wikimedia.org/wiki/File:Jenson_Button_2009.jpg), [Sergio Pérez](https://commons.wikimedia.org/wiki/File:2019_Formula_One_tests_Barcelona,_P%C3%A9rez_%2847200017422%29.jpg), [Jackie Stewart](https://commons.wikimedia.org/wiki/File:Anefo_922-5524_Jackie_Stewart,_Prins_Bernhard_Zandvoort_21.06.1969_crop.jpg) et [Juan Manuel Fangio](https://commons.wikimedia.org/wiki/File:Juan_Manuel_Fangio.jpg), Wikimedia Commons, auteur et licence sur la page de chaque fichier.</sub>
+![Interlagos, trois époques : Senna 1994, Schumacher 2006 et Hamilton 2018 sur le même tour, et l'écart entre eux sur la piste](docs/trois-epoques-1.webp)
+
+![La liste des circuits, avec le tracé choisi à côté](docs/fiches-circuits-12.webp)
+
+<sub>Photos : [Valtteri Bottas](https://commons.wikimedia.org/wiki/File:Valtteri_Bottas_2019_Formula_One_tests_Barcelona_%28cropped%29.jpg), [Fernando Alonso](https://commons.wikimedia.org/wiki/File:Alonso,_2005_San_Marino_Grand_Prix_Podium.JPG), [Kimi Räikkönen](https://commons.wikimedia.org/wiki/File:Kimi_Raikkonen_2017_Malaysia_2.jpg), [Ralf Schumacher](https://commons.wikimedia.org/wiki/File:Ralf_Schumacher_cropped.jpg), [Rubens Barrichello](https://commons.wikimedia.org/wiki/File:BARRICHELLO_Rubens-24x30-1999.jpg), [Charles Leclerc](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3978_by_Stepro_%28cropped2%29.jpg), [Gerhard Berger](https://commons.wikimedia.org/wiki/File:Gerhard_Berger_1991USA_%28cropped%29.jpg), [Andrea Kimi Antonelli](https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010_%28cropped2%29.jpg), [Max Verstappen](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg), [George Russell](https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3019_%28cropped%29.jpg), [Lando Norris](https://commons.wikimedia.org/wiki/File:2026-08-22_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2551_%28cropped%29.jpg), [Ayrton Senna](https://commons.wikimedia.org/wiki/File:Senna_1992_Monaco_cropped_2.jpg), [Alain Prost](https://commons.wikimedia.org/wiki/File:Alain_Prost_in_1985_%28cropped%29.jpg), [Michael Schumacher](https://commons.wikimedia.org/wiki/File:GP_Imola2005_Podium_%28Michael_Schumacher%29.jpg), [Lewis Hamilton](https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852498120773%29_%28cropped%29.jpg), [Nico Rosberg](https://commons.wikimedia.org/wiki/File:Nico_Rosberg_2016_Malaysia_1.jpg), [Daniel Ricciardo](https://commons.wikimedia.org/wiki/File:Daniel_Ricciardo,_British_GP_2022_%2852382795735%29_%28cropped%29.jpg), [Sebastian Vettel](https://commons.wikimedia.org/wiki/File:Sebastian_Vettel_2015_Malaysia_podium_1.jpg), [Carlos Sainz](https://commons.wikimedia.org/wiki/File:2019_Formula_One_tests_Barcelona,_Sainz_%2847251966861%29.jpg), [Damon Hill](https://commons.wikimedia.org/wiki/File:Damon_Hill_in_the_paddock_before_the_1993_British_Grand_Prix_%2832873541593%29_%28cropped%29.jpg), [Jacques Villeneuve](https://commons.wikimedia.org/wiki/File:Jacques_Villeneuve_at_Mont-Tremblant_2010_01.jpg), [Jenson Button](https://commons.wikimedia.org/wiki/File:Jenson_Button_2009.jpg), [Sergio Pérez](https://commons.wikimedia.org/wiki/File:2019_Formula_One_tests_Barcelona,_P%C3%A9rez_%2847200017422%29.jpg), [Jackie Stewart](https://commons.wikimedia.org/wiki/File:Anefo_922-5524_Jackie_Stewart,_Prins_Bernhard_Zandvoort_21.06.1969_crop.jpg) et [Juan Manuel Fangio](https://commons.wikimedia.org/wiki/File:Juan_Manuel_Fangio.jpg), Wikimedia Commons, auteur et licence sur la page de chaque fichier.</sub>
 
 ### Les records
 
 83 classements rangés en six familles : carrière, séries, âges, saison, malchance, équipes. Chaque record prend la forme qui lui va : une course de monoplaces, des chaînes, une échelle des âges, des anneaux. Des flèches passent de l'un à l'autre.
 
-![Les records : cinq monoplaces en 3D vers la ligne d'arrivée, à leur vraie distance au classement des titres mondiaux, une frise des saisons au-dessus et six cartes autour : carrière, séries, meilleur au choix, saisons, records à portée, équipes](docs/records-17.webp)
+![Les records : cinq monoplaces en 3D vers la ligne d'arrivée, à leur vraie distance au classement des titres mondiaux, une frise des saisons au-dessus et six cartes autour : carrière, séries, meilleur au choix, saisons, records à portée, équipes](docs/records-18.webp)
 
 Les records à portée comparent chaque pilote en activité au suivant du classement de tous les temps. Un bloc par victoire, pole ou départ qui lui manque.
 
-![Les records à portée : Norris à une victoire de Button, deux monoplaces en 3D presque côte à côte, et chaque pilote en activité derrière celui qu'il peut rejoindre](docs/records-a-portee-1.webp)
+![Les records à portée : Norris à une victoire de Button, deux monoplaces en 3D presque côte à côte, et chaque pilote en activité derrière celui qu'il peut rejoindre](docs/records-a-portee-2.webp)
 
 Le meilleur pilote de tous les temps, selon ses propres critères : huit mesures à cocher, un classement refait aussitôt.
 
-![Le meilleur, selon toi : sept piles de blocs, un bloc par critère, Hamilton devant Fangio et Schumacher](docs/meilleur-1.webp)
+![Le meilleur, selon toi : sept piles de blocs, un bloc par critère, Hamilton devant Fangio et Schumacher](docs/meilleur-2.webp)
 
 ### En carte ou en tableau de bord
 
 Les quatre onglets existent aussi en page classique, à faire défiler, un graphique par ligne. Un bouton passe d'une présentation à l'autre sans changer de page.
 
-![Monza en tableau de bord : tous les vainqueurs du circuit, de 1950 à 2026](docs/tableau-de-bord-3.webp)
+![Monza en tableau de bord : tous les vainqueurs du circuit, de 1950 à 2026](docs/tableau-de-bord-4.webp)
 
 ### Pensé aussi pour le téléphone
 
