@@ -55,6 +55,18 @@ De coéquipier en coéquipier, une route relie deux pilotes qui n'ont jamais cou
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/coequipiers-2-sombre.webp"><img alt="De Senna à Verstappen par quatre coéquipiers : une route aux couleurs des écuries, un portrait à chaque étape" src="docs/coequipiers-2.webp"></picture>
 
+### Une affiche pour chaque page
+
+Le bouton de partage dessine une affiche de la page ouverte : pilote, écurie, circuit, saison, Grand Prix ou duel. La monoplace, rendue dans Blender, prend la couleur de l'écurie, et l'image se compose dans le navigateur en une demi-seconde.
+
+<img alt="Trois affiches à partager : Ayrton Senna, Spa et Abu Dhabi 2021, une monoplace à la couleur de l'écurie, le logo JAMBAR F1 peint sur la piste sous les roues" src="docs/affiches-1.webp">
+
+### Une saison en une minute
+
+Les courses s'enchaînent sur le globe pendant que chaque pilote avance de ses points vers l'arrivée. Les 77 saisons, avec le barème et les résultats retenus à l'époque, et la course où le titre s'est joué.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/saison-minute-1-sombre.webp"><img alt="La saison 2021 en une minute : les courses sur le globe, et la route des points jusqu'à l'arrivée, Verstappen 8 points devant Hamilton" src="docs/saison-minute-1.webp"></picture>
+
 ### Le monde des Grands Prix
 
 78 circuits, dans 34 pays. On zoome du monde entier jusqu'au tracé, et chaque mesure change la carte.
@@ -109,7 +121,7 @@ Et si un autre pilote avait gagné ? On choisit une course, puis son vainqueur, 
 
 Les points d'aujourd'hui s'appliquent à toutes les saisons d'avant 2010. Sept titres changent de mains, dont celui de 1988, qui passe de Senna à Prost.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/points-1988-2-sombre.webp"><img alt="La saison 1988 avec les points d'aujourd'hui : Prost champion à la place de Senna" src="docs/points-1988-2.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/points-1988-3-sombre.webp"><img alt="La saison 1988 avec les points d'aujourd'hui : Prost champion à la place de Senna" src="docs/points-1988-3.webp"></picture>
 
 ### Un copilote qui répond avec des chiffres
 
