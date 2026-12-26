@@ -8,7 +8,7 @@
 
 [English](https://jambar-f1.pages.dev/?lang=en), [العربية](https://jambar-f1.pages.dev/?lang=ar), [Español](https://jambar-f1.pages.dev/?lang=es), [Français](https://jambar-f1.pages.dev/?lang=fr), [Português](https://jambar-f1.pages.dev/?lang=pt)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/fiche-senna-19-sombre.webp"><img alt="Fiche d'Ayrton Senna : portrait derrière la monoplace, une barre par Grand Prix autour d'elle, et six affiches aux couleurs de ses écuries" src="docs/fiche-senna-19.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/fiche-senna-20-sombre.webp"><img alt="Fiche d'Ayrton Senna : portrait derrière la monoplace, une barre par Grand Prix autour d'elle, et six affiches aux couleurs de ses écuries" src="docs/fiche-senna-20.webp"></picture>
 
 | 1 172 | 26 007 | 793 | 275 | 26 | 5 |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -27,15 +27,19 @@
 
 ## Le site en images
 
-### Un tour de circuit, derrière la voiture
+### Un tour de circuit, en trois vues
 
 Un tour réel, mesuré sur la voiture : virage à venir, vitesse, rapport, frein et DRS.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/suivi-voiture-11-sombre.webp"><img alt="Tour de Spa-Francorchamps suivi en 3D, de jour : virage à venir, vitesse, rapport, frein, DRS et plan du circuit" src="docs/suivi-voiture-11.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/suivi-voiture-13-sombre.webp"><img alt="Tour de Spa-Francorchamps en 3D, vu de derrière la voiture : virage à venir, vitesse, rapport, frein, DRS, plan du circuit et choix entre trois vues" src="docs/suivi-voiture-13.webp"></picture>
+
+Le même tour se regarde aussi au-dessus du cockpit ou à la place du pilote.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/cockpit-1-sombre.webp"><img alt="Le même tour depuis le cockpit : le volant et son afficheur aux vraies valeurs, les rétroviseurs qui reflètent la piste derrière" src="docs/cockpit-1.webp"></picture>
 
 Un décor propre à chacun des 26 circuits.
 
-<img alt="Le tour en 3D à Interlagos, à Monaco, à Monza et à Singapour, de nuit" src="docs/suivi-voiture-12.webp">
+<img alt="Le tour en 3D à Interlagos derrière la voiture, à Monaco au-dessus du cockpit, à Monza dans le cockpit et à Singapour de nuit" src="docs/suivi-voiture-14.webp">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/circuit-spa-7-sombre.webp"><img alt="Spa-Francorchamps en relief, coloré selon la vitesse, avec le nom des virages" src="docs/circuit-spa-7.webp"></picture>
 
@@ -43,7 +47,7 @@ Un décor propre à chacun des 26 circuits.
 
 Tout un championnat devient une course. Les six premiers foncent vers le globe, et l'écart entre les voitures est l'écart en points. Au-dessus de chacune roule une petite étiquette : rang, points et retard sur le premier. Un pilote qui entre parmi les six arrive par l'arrière, celui qui en sort se laisse dépasser. À droite défilent le vainqueur, le podium, la pole, le meilleur tour, les abandons et le fait marquant. Les 77 saisons sont là, avec le barème et les résultats retenus à l'époque.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/saison-minute-5-sombre.webp"><img alt="La saison 2021 en une minute, après Sochi : six monoplaces roulent vers le globe, chacune avec son étiquette, rang, photo, points et écart ; Hamilton 2 points devant Verstappen" src="docs/saison-minute-5.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/saison-minute-6-sombre.webp"><img alt="La saison 2021 en une minute, après Sochi : six monoplaces roulent vers le globe, chacune avec son étiquette, rang, photo, points et écart ; Hamilton 2 points devant Verstappen" src="docs/saison-minute-6.webp"></picture>
 
 ### Les pilotes, un par un
 
@@ -51,7 +55,7 @@ Chaque fiche suit le même plan. Le portrait du pilote apparaît derrière la vo
 
 Le duel met deux pilotes face à face, sur toute leur carrière puis sur leurs seules courses communes.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/duel-18-sombre.webp"><img alt="Duel entre Senna et Prost" src="docs/duel-18.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/duel-19-sombre.webp"><img alt="Duel entre Senna et Prost" src="docs/duel-19.webp"></picture>
 
 Une carrière sur le globe : un bloc par victoire, posé sur sa ville.
 
@@ -59,13 +63,13 @@ Une carrière sur le globe : un bloc par victoire, posé sur sa ville.
 
 De coéquipier en coéquipier, deux pilotes qui n'ont jamais couru ensemble finissent reliés : entre deux portraits, l'écurie partagée et l'année.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/coequipiers-4-sombre.webp"><img alt="De Senna à Verstappen par quatre coéquipiers : six portraits alignés, l'écurie partagée écrite entre deux pilotes, et leurs voitures côte à côte sur la piste, de 1994 à 2024" src="docs/coequipiers-4.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/coequipiers-5-sombre.webp"><img alt="De Senna à Verstappen par quatre coéquipiers : six portraits alignés, l'écurie partagée écrite entre deux pilotes, et leurs voitures côte à côte sur la piste, de 1994 à 2024" src="docs/coequipiers-5.webp"></picture>
 
 ### Une affiche pour chaque page
 
 Le bouton de partage dessine une affiche de la page ouverte : pilote, écurie, circuit, saison, Grand Prix ou duel. La monoplace, rendue dans Blender, prend la couleur de l'écurie, et l'image se compose dans le navigateur en une demi-seconde.
 
-<img alt="Trois affiches à partager : Ayrton Senna, Spa et Abu Dhabi 2021, une monoplace à la couleur de l'écurie, le logo JAMBAR F1 peint sur la piste sous les roues" src="docs/affiches-1.webp">
+<img alt="Trois affiches à partager : Ayrton Senna, Spa et Abu Dhabi 2021, une monoplace à la couleur de l'écurie, le logo JAMBAR F1 peint sur la piste à côté d'elle" src="docs/affiches-2.webp">
 
 ### Le monde des Grands Prix
 
@@ -103,7 +107,7 @@ Une frise des années remet chaque ancien tracé à l'échelle, autour du circui
 
 83 classements rangés en six familles : carrière, séries, âges, saison, malchance, équipes. Chaque record prend la forme qui lui va : une course de monoplaces, des chaînes, une échelle des âges, des anneaux.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/records-19-sombre.webp"><img alt="Les records : cinq monoplaces en 3D, chacune à son nombre de titres mondiaux, une frise des saisons au-dessus et six affiches autour : carrière, séries, meilleur au choix, saisons, records à portée, équipes" src="docs/records-19.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/records-20-sombre.webp"><img alt="Les records : cinq monoplaces en 3D, chacune à son nombre de titres mondiaux, une frise des saisons au-dessus et six affiches autour : carrière, séries, meilleur au choix, saisons, records à portée, équipes" src="docs/records-20.webp"></picture>
 
 Le meilleur pilote de tous les temps, selon ses propres critères : huit mesures à cocher, un classement refait aussitôt.
 
@@ -111,7 +115,7 @@ Le meilleur pilote de tous les temps, selon ses propres critères : huit mesures
 
 Les records à portée comparent chaque pilote en activité au suivant du classement de tous les temps.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/records-a-portee-2-sombre.webp"><img alt="Les records à portée : Norris à une victoire de Button, deux monoplaces en 3D presque côte à côte, et chaque pilote en activité derrière celui qu'il peut rejoindre" src="docs/records-a-portee-2.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/records-a-portee-3-sombre.webp"><img alt="Les records à portée : Norris à une victoire de Button, deux monoplaces en 3D presque côte à côte, et chaque pilote en activité derrière celui qu'il peut rejoindre" src="docs/records-a-portee-3.webp"></picture>
 
 ### Refaire l'histoire
 
@@ -194,7 +198,7 @@ Six affiches autour du globe, chacune avec sa réponse et un lien. Un clic ouvre
 
 Pilotes, écuries, duels, circuits et saisons, chacun avec sa liste complète et sa recherche.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/fiches-19-sombre.webp"><img alt="Les fiches : une monoplace en 3D sur le circuit de Barcelone, et six affiches autour, pilotes, écuries, duel, circuits, saisons et chaînes de coéquipiers, chacune avec son sujet en grand et un lien" src="docs/fiches-19.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/fiches-20-sombre.webp"><img alt="Les fiches : une monoplace en 3D sur le circuit de Barcelone, et six affiches autour, pilotes, écuries, duel, circuits, saisons et chaînes de coéquipiers, chacune avec son sujet en grand et un lien" src="docs/fiches-20.webp"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/fiches-circuits-12-sombre.webp"><img alt="La liste des circuits, avec le tracé choisi à côté" src="docs/fiches-circuits-12.webp"></picture>
 
