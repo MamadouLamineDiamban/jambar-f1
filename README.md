@@ -198,7 +198,7 @@ Six affiches autour du globe, chacune avec sa réponse et un lien. Un clic ouvre
 
 Pilotes, écuries, duels, circuits et saisons, chacun avec sa liste complète et sa recherche.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/fiches-20-sombre.webp"><img alt="Les fiches : une monoplace en 3D sur le circuit de Barcelone, et six affiches autour, pilotes, écuries, duel, circuits, saisons et chaînes de coéquipiers, chacune avec son sujet en grand et un lien" src="docs/fiches-20.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/fiches-21-sombre.webp"><img alt="Les fiches : une monoplace en 3D sur le circuit de Barcelone, et six affiches autour, pilotes, écuries, duel, circuits, saisons et chaînes de coéquipiers, chacune avec son sujet en grand et un lien" src="docs/fiches-21.webp"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/fiches-circuits-12-sombre.webp"><img alt="La liste des circuits, avec le tracé choisi à côté" src="docs/fiches-circuits-12.webp"></picture>
 
