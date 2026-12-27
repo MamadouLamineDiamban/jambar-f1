@@ -31,15 +31,15 @@
 
 Un tour réel, mesuré sur la voiture : virage à venir, vitesse, rapport, frein et DRS.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/suivi-voiture-13-sombre.webp"><img alt="Tour de Spa-Francorchamps en 3D, vu de derrière la voiture : virage à venir, vitesse, rapport, frein, DRS, plan du circuit et choix entre trois vues" src="docs/suivi-voiture-13.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/suivi-voiture-15-sombre.webp"><img alt="Tour de Spa-Francorchamps en 3D, vu de derrière la voiture : virage à venir, vitesse, rapport, frein, DRS, plan du circuit et choix entre trois vues" src="docs/suivi-voiture-15.webp"></picture>
 
 Le même tour se regarde aussi au-dessus du cockpit ou à la place du pilote.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/cockpit-1-sombre.webp"><img alt="Le même tour depuis le cockpit : le volant et son afficheur aux vraies valeurs, les rétroviseurs qui reflètent la piste derrière" src="docs/cockpit-1.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/cockpit-2-sombre.webp"><img alt="Le même tour depuis le cockpit : le volant et son afficheur aux vraies valeurs, les rétroviseurs qui reflètent la piste derrière" src="docs/cockpit-2.webp"></picture>
 
 Un décor propre à chacun des 26 circuits.
 
-<img alt="Le tour en 3D à Interlagos derrière la voiture, à Monaco au-dessus du cockpit, à Monza dans le cockpit et à Singapour de nuit" src="docs/suivi-voiture-14.webp">
+<img alt="Le tour en 3D à Interlagos derrière la voiture, à Monaco au-dessus du cockpit, à Monza dans le cockpit et à Singapour de nuit" src="docs/suivi-voiture-16.webp">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/circuit-spa-7-sombre.webp"><img alt="Spa-Francorchamps en relief, coloré selon la vitesse, avec le nom des virages" src="docs/circuit-spa-7.webp"></picture>
 
