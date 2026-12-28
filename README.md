@@ -75,7 +75,7 @@ Le bouton de partage dessine une affiche de la page ouverte : pilote, écurie, c
 
 78 circuits, dans 34 pays. On zoome du monde entier jusqu'au tracé, et chaque mesure change la carte.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/globe-7-sombre.webp"><img alt="Le globe des circuits : Monza en tête, avec 76 victoires" src="docs/globe-7.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/globe-8-sombre.webp"><img alt="Le globe des circuits : Monza en tête, avec 76 victoires" src="docs/globe-8.webp"></picture>
 
 ### Revivre un Grand Prix
 
@@ -153,7 +153,7 @@ Chaque texte et chaque réponse du copilote sont traduits, avec les nombres et l
 
 Six affiches autour du globe, chacune avec sa réponse et un lien. Un clic ouvre le graphique en grand, et une sélection se répercute sur tous les autres.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/vue-ensemble-17-sombre.webp"><img alt="Vue d'ensemble : six affiches autour du globe, victoires par pilote, par année, de suite, par place de départ, côte à côte et tous les chiffres, chacune avec son sujet en grand et un lien ; un clic ouvre son graphique" src="docs/vue-ensemble-17.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/vue-ensemble-18-sombre.webp"><img alt="Vue d'ensemble : six affiches autour du globe, victoires par pilote, par année, de suite, par place de départ, côte à côte et tous les chiffres, chacune avec son sujet en grand et un lien ; un clic ouvre son graphique" src="docs/vue-ensemble-18.webp"></picture>
 
 **Les années.** Plus un bloc est haut, plus il y a de victoires. Un ruban suit un pilote d'une année à la suivante, et une coupe désigne le champion du monde.
 
