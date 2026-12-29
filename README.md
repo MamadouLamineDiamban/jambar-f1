@@ -8,7 +8,7 @@
 
 [English](https://jambar-f1.pages.dev/?lang=en), [العربية](https://jambar-f1.pages.dev/?lang=ar), [Español](https://jambar-f1.pages.dev/?lang=es), [Français](https://jambar-f1.pages.dev/?lang=fr), [Português](https://jambar-f1.pages.dev/?lang=pt)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/fiches-22-sombre.webp"><img alt="Les fiches : une monoplace en 3D ouverte pièce par pièce, et autour d'elle les six thèmes, pilotes, écuries, duel, circuits, saisons et de pilote en pilote ; toucher une pièce ouvre son thème" src="docs/fiches-22.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/fiches-23-sombre.webp"><img alt="Les fiches : une monoplace en 3D ouverte pièce par pièce, et autour d'elle les six thèmes, pilotes, écuries, duel, circuits, saisons et de pilote en pilote ; toucher une pièce ouvre son thème" src="docs/fiches-23.webp"></picture>
 
 | 1 172 | 26 007 | 793 | 275 | 26 | 5 |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -31,19 +31,19 @@
 
 Le globe de l'accueil grandit sur place, et un objet en 3D paraît pour chacun des six thèmes. Un clic : l'objet s'approche, puis son graphique s'ouvre.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/vue-ensemble-20-sombre.webp"><img alt="Vue d'ensemble : le globe des circuits au centre, des lignes relient Monza aux autres grands circuits ; autour, un objet en 3D par thème, casque, aileron, pneus, monoplace, deux casques et tracé" src="docs/vue-ensemble-20.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/vue-ensemble-21-sombre.webp"><img alt="Vue d'ensemble : le globe des circuits au centre, des lignes relient Monza aux autres grands circuits ; autour, un objet en 3D par thème, casque, aileron, pneus, monoplace, deux casques et tracé" src="docs/vue-ensemble-21.webp"></picture>
 
 ### Une course devient une tour
 
 Le circuit monte d'un étage à chaque tour de piste, à la couleur du pilote en tête. Un bouton rejoue la course, et la tour se construit sous les voitures.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/course-tour-1-sombre.webp"><img alt="Abu Dhabi 2026 en tour : un étage par tour de piste, à la couleur du pilote en tête, les voitures au sommet et la frise de la course dessous" src="docs/course-tour-1.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/course-tour-2-sombre.webp"><img alt="Abu Dhabi 2026 en tour : un étage par tour de piste, à la couleur du pilote en tête, les voitures au sommet et la frise de la course dessous" src="docs/course-tour-2.webp"></picture>
 
 ### Un moteur pour les records
 
 Le V6 s'ouvre sur place. Chaque piston porte le chiffre d'un record et mène à sa famille.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/records-21-sombre.webp"><img alt="Les records : un moteur V6 ouvert en 3D, six pistons pour six familles, le chiffre du record peint sur chacun : 106 victoires pour Hamilton, 10 de suite pour Verstappen" src="docs/records-21.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/records-22-sombre.webp"><img alt="Les records : un moteur V6 ouvert en 3D, six pistons pour six familles, le chiffre du record peint sur chacun : 106 victoires pour Hamilton, 10 de suite pour Verstappen" src="docs/records-22.webp"></picture>
 
 ### Un tour de circuit, en trois vues
 
