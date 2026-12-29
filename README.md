@@ -29,9 +29,9 @@
 
 ### Un globe qui s'ouvre
 
-Le globe de l'accueil grandit sur place, et un objet en 3D paraît pour chacun des six thèmes. Un clic : l'objet s'approche, puis son graphique s'ouvre.
+Le globe de l'accueil s'ouvre en six tranches, une par thème. Un clic : la tranche sort vers son nom, puis le graphique s'ouvre.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/vue-ensemble-21-sombre.webp"><img alt="Vue d'ensemble : le globe des circuits au centre, des lignes relient Monza aux autres grands circuits ; autour, un objet en 3D par thème, casque, aileron, pneus, monoplace, deux casques et tracé" src="docs/vue-ensemble-21.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/vue-ensemble-22-sombre.webp"><img alt="Vue d'ensemble : Lewis Hamilton en photo à côté du chiffre 106, cinq autres thèmes en liste avec leur lien, et le globe ouvert en six tranches" src="docs/vue-ensemble-22.webp"></picture>
 
 ### Une course devient une tour
 
