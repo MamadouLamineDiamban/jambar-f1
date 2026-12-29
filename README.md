@@ -29,9 +29,9 @@
 
 ### Un globe qui s'ouvre
 
-Le globe de l'accueil s'ouvre sur place. Une tige marque chaque circuit, plus haute s'il a reçu plus de Grands Prix, et un objet en 3D porte chacun des six thèmes.
+Le globe de l'accueil grandit sur place, et un objet en 3D paraît pour chacun des six thèmes. Un clic : l'objet s'approche, puis son graphique s'ouvre.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/vue-ensemble-19-sombre.webp"><img alt="Vue d'ensemble : le globe en 3D, continents en relief, une tige par circuit, plus haute s'il a reçu plus de Grands Prix ; autour, un objet par thème, casque, aileron, pneus, monoplace, deux casques et tracé" src="docs/vue-ensemble-19.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/vue-ensemble-20-sombre.webp"><img alt="Vue d'ensemble : le globe des circuits au centre, des lignes relient Monza aux autres grands circuits ; autour, un objet en 3D par thème, casque, aileron, pneus, monoplace, deux casques et tracé" src="docs/vue-ensemble-20.webp"></picture>
 
 ### Une course devient une tour
 
