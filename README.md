@@ -33,6 +33,18 @@ Le globe de l'accueil s'ouvre sur place. Une tige marque chaque circuit, plus ha
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/vue-ensemble-19-sombre.webp"><img alt="Vue d'ensemble : le globe en 3D, continents en relief, une tige par circuit, plus haute s'il a reçu plus de Grands Prix ; autour, un objet par thème, casque, aileron, pneus, monoplace, deux casques et tracé" src="docs/vue-ensemble-19.webp"></picture>
 
+### Une course devient une tour
+
+Le circuit monte d'un étage à chaque tour de piste, à la couleur du pilote en tête. Un bouton rejoue la course, et la tour se construit sous les voitures.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/course-tour-1-sombre.webp"><img alt="Abu Dhabi 2026 en tour : un étage par tour de piste, à la couleur du pilote en tête, les voitures au sommet et la frise de la course dessous" src="docs/course-tour-1.webp"></picture>
+
+### Un moteur pour les records
+
+Le V6 s'ouvre sur place. Chaque piston porte le chiffre d'un record et mène à sa famille.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/records-21-sombre.webp"><img alt="Les records : un moteur V6 ouvert en 3D, six pistons pour six familles, le chiffre du record peint sur chacun : 106 victoires pour Hamilton, 10 de suite pour Verstappen" src="docs/records-21.webp"></picture>
+
 ### Un tour de circuit, en trois vues
 
 Un tour réel, mesuré sur la voiture : virage à venir, vitesse, rapport, frein et DRS.
@@ -87,8 +99,6 @@ Le bouton de partage dessine une affiche de la page ouverte : pilote, écurie, c
 
 Les 1 172 Grands Prix depuis 1950, un par un. À partir de 1996, la course est rejouée tour par tour : les voitures sur le circuit, l'écart entre les deux premiers, qui a mené, les passages au stand, les places gagnées. Avant, la grille, l'arrivée, et le tour et la raison de chaque abandon.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/grand-prix-5-sombre.webp"><img alt="Abu Dhabi 2021 rejoué : les voitures sur le circuit au 32e tour, la frise des tours en tête et six blocs autour" src="docs/grand-prix-5.webp"></picture>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/places-2-sombre.webp"><img alt="Les places de chaque pilote, du départ à l'arrivée : un bloc à cinq moments de la course, reliés par des rubans aux couleurs des écuries" src="docs/places-2.webp"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/grand-prix-1988-5-sombre.webp"><img alt="Suzuka 1988 : la grille, les 26 voitures au départ, les places gagnées et les abandons, tour après tour" src="docs/grand-prix-1988-5.webp"></picture>
@@ -111,9 +121,7 @@ Une frise des années remet chaque ancien tracé à l'échelle, autour du circui
 
 ### Les records
 
-83 classements rangés en six familles : carrière, séries, âges, saison, malchance, équipes. Chaque record prend la forme qui lui va : une course de monoplaces, des chaînes, une échelle des âges, des anneaux.
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/records-20-sombre.webp"><img alt="Les records : cinq monoplaces en 3D, chacune à son nombre de titres mondiaux, une frise des saisons au-dessus et six affiches autour : carrière, séries, meilleur au choix, saisons, records à portée, équipes" src="docs/records-20.webp"></picture>
+83 classements rangés en six familles : carrière, séries, âges, saison, malchance, équipes. Chaque record prend la forme qui lui va : des chaînes, une échelle des âges, des anneaux.
 
 Le meilleur pilote de tous les temps, selon ses propres critères : huit mesures à cocher, un classement refait aussitôt.
 
