@@ -27,6 +27,12 @@
 
 ## Le site en images
 
+### Un globe qui s'ouvre
+
+Le globe de l'accueil s'ouvre sur place. Une tige marque chaque circuit, plus haute s'il a reçu plus de Grands Prix, et un objet en 3D porte chacun des six thèmes.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/vue-ensemble-19-sombre.webp"><img alt="Vue d'ensemble : le globe en 3D, continents en relief, une tige par circuit, plus haute s'il a reçu plus de Grands Prix ; autour, un objet par thème, casque, aileron, pneus, monoplace, deux casques et tracé" src="docs/vue-ensemble-19.webp"></picture>
+
 ### Un tour de circuit, en trois vues
 
 Un tour réel, mesuré sur la voiture : virage à venir, vitesse, rapport, frein et DRS.
@@ -151,9 +157,7 @@ Chaque texte et chaque réponse du copilote sont traduits, avec les nombres et l
 
 ### Des graphiques qui se répondent
 
-Six affiches autour du globe, chacune avec sa réponse et un lien. Un clic ouvre le graphique en grand, et une sélection se répercute sur tous les autres.
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/vue-ensemble-18-sombre.webp"><img alt="Vue d'ensemble : six affiches autour du globe, victoires par pilote, par année, de suite, par place de départ, côte à côte et tous les chiffres, chacune avec son sujet en grand et un lien ; un clic ouvre son graphique" src="docs/vue-ensemble-18.webp"></picture>
+Chaque thème du globe ouvre son graphique en grand, et une sélection se répercute sur tous les autres.
 
 **Les années.** Plus un bloc est haut, plus il y a de victoires. Un ruban suit un pilote d'une année à la suivante, et une coupe désigne le champion du monde.
 
