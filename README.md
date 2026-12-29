@@ -27,11 +27,11 @@
 
 ## Le site en images
 
-### Un globe qui s'ouvre
+### Une brique par Grand Prix
 
-Le globe de l'accueil s'ouvre en six tranches, une par thème. Un clic : la tranche sort vers son nom, puis le graphique s'ouvre.
+Chaque Grand Prix depuis 1950 est une brique posée sur son circuit. Six thèmes au choix : au survol, le graphique change et les briques concernées prennent la couleur de l'écurie.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/vue-ensemble-22-sombre.webp"><img alt="Vue d'ensemble : Lewis Hamilton en photo à côté du chiffre 106, cinq autres thèmes en liste avec leur lien, et le globe ouvert en six tranches" src="docs/vue-ensemble-22.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamadouLamineDiamban/jambar-f1/master/docs/vue-ensemble-23-sombre.webp"><img alt="Vue d'ensemble : à droite, un globe où chaque Grand Prix est une brique à la couleur de l'écurie gagnante ; à gauche, 44 % des victoires depuis la pole et des rubans de la place de départ à l'écurie" src="docs/vue-ensemble-23.webp"></picture>
 
 ### Une course devient une tour
 
